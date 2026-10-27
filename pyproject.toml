@@ -1,7 +1,7 @@
 [project]
 name = "duanju"
 version = "1.0.0"
-description = "AI 短剧工程：答伦设定、知识库、镜头表编译"
+description = "AI 短剧工程：答伦城查询、影视知识库、镜头表编译"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

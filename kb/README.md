@@ -1,6 +1,6 @@
 # AI 短剧知识库（DuckDB）
 
-所有资料都放进 `data/kb.duckdb`，用 `scripts/kb.py` 来查询和导出。
+影视资料放进 `data/kb.duckdb`，用 `python -m duanju kb` 或 `scripts/kb.py` 查询和导出。答伦城不在这个库里，查城用 `python -m duanju city`。
 **库是生成出来的**：要改内容就改下面这些源文件，任何命令发现源文件比库新，都会先自动重建。
 
 ```
@@ -46,7 +46,8 @@ kb/schema.sql, views.sql   表结构与视图
 ## 常用命令
 
 ```powershell
-$kb = ".\.venv\Scripts\python.exe scripts\kb.py"
+$kb = ".\.venv\Scripts\python.exe -m duanju kb"
+iex "$kb doctor"                             # 登记和磁盘是否一致，不重建
 iex "$kb stats"                              # 概览
 iex "$kb tags 结构"                           # 某个分面的标签
 iex "$kb find 相认"                           # 全文搜索

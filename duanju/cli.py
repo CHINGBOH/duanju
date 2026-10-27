@@ -1,4 +1,4 @@
-"""命令行：analyze 写镜头表，render 出片，demo 用假素材跑通整条管线。"""
+"""命令行。三条线：city 查答伦，kb 查影视资料，render 把镜头表做成竖屏成片。"""
 
 from __future__ import annotations
 
@@ -17,8 +17,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main(argv: list[str] | None = None) -> None:
-    parser = argparse.ArgumentParser(prog="duanju", description="把 AI 短剧镜头表编译成 ffmpeg 滤镜图并渲染。")
+    parser = argparse.ArgumentParser(
+        prog="duanju",
+        description="答伦城、影视知识库、镜头表出片。三条线分开：城不进知识库，出片不读城。",
+    )
     commands = parser.add_subparsers(dest="command", required=True)
+
+    city = commands.add_parser("city", help="查答伦纪元 1 年的席位、房间、年景和商队", add_help=False)
+    city.add_argument("city_args", nargs=argparse.REMAINDER)
+    city.set_defaults(func=cmd_city)
+
+    kb = commands.add_parser("kb", help="查 docs/ 和 books/ 的影视知识库，不含答伦城", add_help=False)
+    kb.add_argument("kb_args", nargs=argparse.REMAINDER)
+    kb.set_defaults(func=cmd_kb)
 
     check = commands.add_parser("check", help="核对时间轴公式，不读素材")
     check.set_defaults(func=cmd_check)
@@ -50,6 +61,33 @@ def main(argv: list[str] | None = None) -> None:
     except (FileNotFoundError, ValueError, RuntimeError) as exc:
         print(exc, file=sys.stderr)
         raise SystemExit(1) from exc
+
+
+def cmd_city(args: argparse.Namespace) -> None:
+    from duanju.city import main as city_main
+
+    rest = list(args.city_args)
+    if rest[:1] == ["--"]:
+        rest = rest[1:]
+    city_main(rest)
+
+
+def cmd_kb(args: argparse.Namespace) -> None:
+    import importlib.util
+
+    rest = list(args.kb_args)
+    if rest[:1] == ["--"]:
+        rest = rest[1:]
+    if not rest:
+        rest = ["-h"]
+    script = ROOT / "scripts" / "kb.py"
+    spec = importlib.util.spec_from_file_location("duanju_kb", script)
+    if spec is None or spec.loader is None:
+        raise RuntimeError(f"找不到 {script}")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    sys.argv = ["kb", *rest]
+    module.main()
 
 
 def cmd_check(_args: argparse.Namespace) -> None:

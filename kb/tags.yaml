@@ -72,7 +72,7 @@
     en: [climax, three-act, denouement, plot, rising action]
     desc: 整体结构骨架
   节拍节奏:
-    zh: [节拍, 节奏, 时长, 秒]
+    zh: [节拍, 节奏, 时长, 3秒]
     en: [rhythm, tempo, pacing, cadence]
     desc: 时间切分与节奏
   单场景:

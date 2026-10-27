@@ -137,7 +137,8 @@ def load_tag_rules() -> list[dict]:
 
 
 def hits(rule: dict, text: str) -> int:
-    n = sum(text.count(w) for w in rule["zh"])
+    # 单字别名会打进几乎每一块，例如「秒」。中文至少两个字才计。
+    n = sum(text.count(w) for w in rule["zh"] if len(w) >= 2)
     if rule["pat"] is not None:
         n += len(rule["pat"].findall(text))
     return n
@@ -188,6 +189,11 @@ def build(verbose: bool = True) -> None:
     src_rows, chunk_rows, tag_rows = [], [], []
     chunk_index: dict[tuple[str, str], list[int]] = {}
     warnings: list[str] = []
+    for path, item in meta.items():
+        if item.get("pending"):
+            continue
+        if not (ROOT / path).is_file():
+            warnings.append(f"sources.yaml 登记了 {path}，磁盘上没有这份 Markdown")
     tagset = {r["tag"] for r in rules}
     cid = 0
     for sid, path in enumerate(source_files(), 1):
@@ -346,7 +352,35 @@ def cmd_tags(con, a) -> None:
     table(con.execute(sql, params).fetchall(), ["分面", "标签", "块", "文件", "手工", "说明"])
 
 
+def cmd_doctor(_con, _a) -> None:
+    """登记和磁盘是否一致。待转写的扫描件不算失败。"""
+    meta = yaml.safe_load((KB / "sources.yaml").read_text(encoding="utf-8"))
+    registered = {m["path"]: m for m in meta}
+    on_disk = []
+    for shelf in SHELVES:
+        for path in sorted((ROOT / shelf).glob("*.md")):
+            if path.name not in SKIP:
+                on_disk.append(path.relative_to(ROOT).as_posix())
+    missing = [path for path, item in registered.items() if not (ROOT / path).is_file() and not item.get("pending")]
+    pending = [path for path, item in registered.items() if item.get("pending") and not (ROOT / path).is_file()]
+    ready = [path for path, item in registered.items() if item.get("pending") and (ROOT / path).is_file()]
+    extra = [path for path in on_disk if path not in registered]
+    print(f"已登记 {len(registered)}，磁盘上 {len(on_disk)}，未登记 {len(extra)}，缺正文 {len(missing)}，待转写 {len(pending)}")
+    for path in extra:
+        print(f"  未登记  {path}")
+    for path in missing:
+        print(f"  缺正文  {path}")
+    for path in pending:
+        print(f"  待转写  {path}")
+    for path in ready:
+        print(f"  已有正文，去掉 pending：{path}")
+    if extra or missing:
+        raise SystemExit(1)
+
+
 def cmd_find(con, a) -> None:
+    if any(q in {"达伦", "答伦", "答伦城"} for q in a.query):
+        print("答伦城不在这个库里。查城用：python -m duanju city find " + " ".join(a.query))
     where, params, score = ["1=1"], [], ["0"]
     for q in a.query:
         where.append("(contains(heading, ?) OR contains(body, ?) OR body ILIKE ?)")
@@ -528,6 +562,7 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     sub.add_parser("build", help="强制重建")
+    sub.add_parser("doctor", help="核对登记和磁盘，不重建库")
     sub.add_parser("stats", help="概览")
     p = sub.add_parser("tags", help="标签词表")
     p.add_argument("facet", nargs="?")
@@ -570,6 +605,9 @@ def main() -> None:
     a = ap.parse_args()
     if a.cmd == "build":
         build()
+        return
+    if a.cmd == "doctor":
+        cmd_doctor(None, a)
         return
     con = connect()
     try:

@@ -304,7 +304,8 @@
   kind: 史料
   provenance: 全文
   tags: [西域史]
-  note: 扫描 OCR。尼雅等地佉卢文书的英译中译。错字要回原书核对。
+  pending: true
+  note: 扫描件还没有 Markdown。PDF 在 books/。转写前不要当成已入库。
 
 - path: books/McKee_故事.md
   title: 故事：材质、结构、风格和银幕剧作的原理
@@ -368,7 +369,8 @@
   kind: 技术
   provenance: 全文
   tags: [人体形态]
-  note: 扫描 OCR。以图为主，文字不完整。
+  pending: true
+  note: 扫描件还没有 Markdown。PDF 在 books/。转写前不要当成已入库。
 
 - path: books/Arijon_电影语言的语法.md
   title: 电影语言的语法
@@ -376,7 +378,8 @@
   kind: 技术
   provenance: 全文
   tags: [视听语法]
-  note: 扫描 OCR。插图修订版。
+  pending: true
+  note: 扫描件还没有 Markdown。PDF 在 books/。转写前不要当成已入库。
 
 - path: books/Katz_电影镜头设计.md
   title: 电影镜头设计：从构思到银幕
@@ -384,7 +387,8 @@
   kind: 技术
   provenance: 全文
   tags: [视听语法]
-  note: 扫描 OCR。原书 Film Directing Shot by Shot。
+  pending: true
+  note: 扫描件还没有 Markdown。PDF 在 books/。转写前不要当成已入库。
 
 - path: books/Murch_眨眼之间_全文.md
   title: 眨眼之间（第2版全文）
@@ -393,7 +397,8 @@
   kind: 技术
   provenance: 全文
   tags: [剪辑原理]
-  note: 扫描 OCR，分辨率低。摘要版仍是 Walter_Murch_In_the_Blink_of_an_Eye.md。
+  pending: true
+  note: 扫描件还没有 Markdown。PDF 在 books/。摘要版仍是 Walter_Murch_In_the_Blink_of_an_Eye.md。
 
 - path: books/Mao_毛泽东选集.md
   title: 毛泽东选集
@@ -402,3 +407,18 @@
   provenance: 全文
   tags: [政治文献]
   note: 用户放入的选集文本，供检索。与短剧技法无关。
+
+- path: books/汉书_西域传.md
+  title: 汉书·西域传
+  author: 班固
+  kind: 史料
+  provenance: 原文
+  tags: [西域史]
+  note: 全学网转存，未校勘。公版史书，不是答伦设定。
+
+- path: docs/漫剧框架与契约.md
+  title: 漫剧框架与契约
+  kind: 工作流
+  provenance: AI编写
+  tags: [AI提示词]
+  note: 漫剧填写顺序和每层锁死后不许改的边界。
