@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>漏刻 · 权力关系图</title>
+<style>
+  :root{color-scheme:dark;font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+  *{box-sizing:border-box} body{margin:0;background:#0b131d;color:#e9eef3}
+  header{padding:18px 24px;border-bottom:1px solid #334358;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  h1{font-size:22px;margin:0} .meta{color:#a7b8c8;font-size:14px}
+  main{display:grid;grid-template-columns:minmax(0,1fr) 365px;height:calc(100vh - 78px);min-height:650px}
+  .canvas{min-width:0;overflow:auto;background:#111b27} .canvas svg{width:100%;min-width:1050px;height:auto;display:block}
+  aside{border-left:1px solid #334358;padding:20px;overflow:auto;background:#142130}
+  aside h2{font-size:21px;margin:0 0 12px} aside h3{font-size:15px;color:#f3d18b;margin:20px 0 6px}
+  p{line-height:1.55}.muted{color:#9eafbf}.role-list{padding:0;list-style:none}
+  .role-list button{width:100%;text-align:left;margin:4px 0;background:#203244;color:#edf3f8;border:1px solid #3d5268;padding:9px;border-radius:8px;cursor:pointer}
+  .role-list button:hover{border-color:#f3d18b} .chips{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}
+  button{font:inherit} .chip,.export{background:#213246;color:#e9eef3;border:1px solid #455b6f;border-radius:8px;padding:7px 10px;cursor:pointer}
+  .chip.active{background:#745a36;border-color:#d2a965} .export{margin-left:auto}
+  .detail{background:#1b2b3c;border-radius:10px;padding:14px;margin:12px 0;border:1px solid #385066}
+  .label{font-size:12px;color:#9eafbf;letter-spacing:.05em} .value{margin-top:3px}
+  @media(max-width:900px){main{display:block;height:auto}.canvas svg{min-width:850px}aside{border-left:0;border-top:1px solid #334358;max-height:none}}
+</style>
+</head>
+<body>
+<header><div><h1>《漏刻》答伦城权力岗位网络</h1><div class="meta">纪元第1年 · 一岗一人 · 约700年七段规划的首张切面</div></div><button class="export" id="export">下载当前 SVG</button></header>
+<main><div class="canvas" id="canvas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" role="img" aria-label="漏刻开篇时代权力岗位与契约关系图">
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif} .ground{fill:#111b27}.zone{fill:#172332;stroke:#334358;stroke-width:2;rx:24} .zone-title{fill:#e7edf5;font-size:25px;font-weight:700} .edge{stroke:#7790a3;stroke-width:2;opacity:.35;fill:none;cursor:pointer} .edge:hover,.edge.active{stroke:#f5cf7d;stroke-width:5;opacity:1} .edge.off{opacity:.045} .node{cursor:pointer}.node rect{fill:#203244;stroke-width:3;rx:14} .node:hover rect,.node.active rect{fill:#31465b;stroke-width:5} .node.off{opacity:.22}.office{fill:#f3f6fa;font-size:22px;font-weight:700} .holder{fill:#f3d18b;font-size:20px}.mandate{fill:#b5c7d5;font-size:14px} .small{fill:#859bb0;font-size:15px}.title{fill:#fff;font-size:34px;font-weight:700} .subtitle{fill:#a8bbca;font-size:17px}</style>
+<rect class="ground" width="1920" height="1200"/>
+<text class="title" x="70" y="49">漏刻 · 答伦城权力岗位与直接契约</text>
+<text class="subtitle" x="70" y="78">纪元第1年切面 · 框内一岗一人 · 连线可在 HTML 中点选查看契约</text>
+<rect class="zone" x="435" y="82" width="1120" height="170"/>
+<text class="zone-title" x="455" y="118" fill="#927bc4">天庭</text>
+<rect class="zone" x="55" y="328" width="265" height="595"/>
+<text class="zone-title" x="75" y="364" fill="#6f91c4">澜朝 · 农耕王朝</text>
+<rect class="zone" x="435" y="303" width="970" height="402"/>
+<text class="zone-title" x="455" y="339" fill="#c99c55">绿洲王廷</text>
+<rect class="zone" x="435" y="745" width="1120" height="385"/>
+<text class="zone-title" x="455" y="781" fill="#58aaa0">城中机构与民间</text>
+<rect class="zone" x="1600" y="328" width="265" height="595"/>
+<text class="zone-title" x="1620" y="364" fill="#c47770">厄兰诸帐 · 游牧联盟</text>
+<line class="edge" data-contract="K01" data-a="H01" data-b="H02" x1="655" y1="153" x2="905" y2="153"><title>K01 司律授界：司律 ↔ 司漏</title></line>
+<line class="edge" data-contract="K02" data-a="H03" data-b="C01" x1="1155" y1="153" x2="705" y2="418"><title>K02 王廷与天庭的条件约：司契 ↔ 执政者</title></line>
+<line class="edge" data-contract="K03" data-a="H04" data-b="H03" x1="1405" y1="153" x2="1155" y2="153"><title>K03 约文复核：巡界使 ↔ 司契</title></line>
+<line class="edge" data-contract="K04" data-a="C01" data-b="C02" x1="705" y1="418" x2="955" y2="418"><title>K04 重大承诺议决：执政者 ↔ 议政长</title></line>
+<line class="edge" data-contract="K05" data-a="C01" data-b="C03" x1="705" y1="418" x2="1205" y2="418"><title>K05 约籍保管令：执政者 ↔ 约籍官</title></line>
+<line class="edge" data-contract="K06" data-a="C01" data-b="C04" x1="705" y1="418" x2="705" y2="588"><title>K06 水额与时刻令：执政者 ↔ 水务总领</title></line>
+<line class="edge" data-contract="K07" data-a="C01" data-b="C05" x1="705" y1="418" x2="955" y2="588"><title>K07 边防报险：执政者 ↔ 边防主将</title></line>
+<line class="edge" data-contract="K08" data-a="C01" data-b="C06" x1="705" y1="418" x2="1205" y2="588"><title>K08 王令审查：执政者 ↔ 法司长</title></line>
+<line class="edge" data-contract="K09" data-a="C01" data-b="P01" x1="705" y1="418" x2="575" y2="868"><title>K09 官时校验令：执政者 ↔ 校时署掌案</title></line>
+<line class="edge" data-contract="K10" data-a="P01" data-b="P02" x1="575" y1="868" x2="825" y2="868"><title>K10 校时与报更：校时署掌案 ↔ 司更人</title></line>
+<line class="edge" data-contract="K11" data-a="P01" data-b="P03" x1="575" y1="868" x2="1075" y2="868"><title>K11 官时副本封存：校时署掌案 ↔ 公档守籍</title></line>
+<line class="edge" data-contract="K12" data-a="P02" data-b="P04" x1="825" y1="868" x2="1325" y2="868"><title>K12 更点与水点告示：司更人 ↔ 水户行首</title></line>
+<line class="edge" data-contract="K13" data-a="C04" data-b="P04" x1="705" y1="588" x2="1325" y2="868"><title>K13 水额履行：水务总领 ↔ 水户行首</title></line>
+<line class="edge" data-contract="K14" data-a="P04" data-b="P06" x1="1325" y1="868" x2="1155" y2="1053"><title>K14 水户议席：水户行首 ↔ 城民议席主持</title></line>
+<line class="edge" data-contract="K15" data-a="P06" data-b="C02" x1="1155" y1="1053" x2="955" y2="418"><title>K15 民意送议：城民议席主持 ↔ 议政长</title></line>
+<line class="edge" data-contract="K16" data-a="D01" data-b="C03" x1="185" y1="443" x2="1205" y2="418"><title>K16 东来履约清单：东来正使 ↔ 约籍官</title></line>
+<line class="edge" data-contract="K17" data-a="D02" data-b="C05" x1="185" y1="613" x2="955" y2="588"><title>K17 护路与驻军界限：东境军府代表 ↔ 边防主将</title></line>
+<line class="edge" data-contract="K18" data-a="D03" data-b="P05" x1="185" y1="783" x2="705" y2="1053"><title>K18 东来互市账：商税使 ↔ 商路行首</title></line>
+<line class="edge" data-contract="K19" data-a="N01" data-b="C03" x1="1735" y1="443" x2="1205" y2="418"><title>K19 北方履约清单：北方正使 ↔ 约籍官</title></line>
+<line class="edge" data-contract="K20" data-a="N02" data-b="C05" x1="1735" y1="613" x2="955" y2="588"><title>K20 边帐停战界限：北境军帐代表 ↔ 边防主将</title></line>
+<line class="edge" data-contract="K21" data-a="N03" data-b="P05" x1="1735" y1="783" x2="705" y2="1053"><title>K21 北方互市账：畜市通事 ↔ 商路行首</title></line>
+<line class="edge" data-contract="K22" data-a="C03" data-b="C02" x1="1205" y1="418" x2="955" y2="418"><title>K22 到期与代价报告：约籍官 ↔ 议政长</title></line>
+<line class="edge" data-contract="K23" data-a="H04" data-b="P03" x1="1405" y1="153" x2="1075" y2="868"><title>K23 人间记录调阅：巡界使 ↔ 公档守籍</title></line>
+<line class="edge" data-contract="K24" data-a="P06" data-b="P02" x1="1155" y1="1053" x2="825" y2="868"><title>K24 公开更点复核请求：城民议席主持 ↔ 司更人</title></line>
+<line class="edge" data-contract="K25" data-a="P05" data-b="C01" x1="705" y1="1053" x2="705" y2="418"><title>K25 商路损失呈报：商路行首 ↔ 执政者</title></line>
+<g class="node" data-role="H01"><rect x="550" y="100" width="210" height="106" stroke="#927bc4"/><text class="small" x="564" y="124">H01 · heaven</text><text class="office" x="564" y="151">司律</text><text class="holder" x="564" y="176">衡微</text><text class="mandate" x="564" y="196">解释天庭契约的适用边界</text><title>司律：衡微。解释天庭契约的适用边界</title></g>
+<g class="node" data-role="H02"><rect x="800" y="100" width="210" height="106" stroke="#927bc4"/><text class="small" x="814" y="124">H02 · heaven</text><text class="office" x="814" y="151">司漏</text><text class="holder" x="814" y="176">观玄</text><text class="mandate" x="814" y="196">监督与时辰相关的天庭执…</text><title>司漏：观玄。监督与时辰相关的天庭执行程序</title></g>
+<g class="node" data-role="H03"><rect x="1050" y="100" width="210" height="106" stroke="#927bc4"/><text class="small" x="1064" y="124">H03 · heaven</text><text class="office" x="1064" y="151">司契</text><text class="holder" x="1064" y="176">云缄</text><text class="mandate" x="1064" y="196">保管人天之间的约文与变…</text><title>司契：云缄。保管人天之间的约文与变更记录</title></g>
+<g class="node" data-role="H04"><rect x="1300" y="100" width="210" height="106" stroke="#927bc4"/><text class="small" x="1314" y="124">H04 · heaven</text><text class="office" x="1314" y="151">巡界使</text><text class="holder" x="1314" y="176">雪衡</text><text class="mandate" x="1314" y="196">核查天庭授权是否越界</text><title>巡界使：雪衡。核查天庭授权是否越界</title></g>
+<g class="node" data-role="D01"><rect x="80" y="390" width="210" height="106" stroke="#6f91c4"/><text class="small" x="94" y="414">D01 · east</text><text class="office" x="94" y="441">东来正使</text><text class="holder" x="94" y="466">梁朔</text><text class="mandate" x="94" y="486">提出本方的通道与供给要…</text><title>东来正使：梁朔。提出本方的通道与供给要求</title></g>
+<g class="node" data-role="D02"><rect x="80" y="560" width="210" height="106" stroke="#6f91c4"/><text class="small" x="94" y="584">D02 · east</text><text class="office" x="94" y="611">东境军府代表</text><text class="holder" x="94" y="636">傅观</text><text class="mandate" x="94" y="656">控制边境驻军与护路承诺</text><title>东境军府代表：傅观。控制边境驻军与护路承诺</title></g>
+<g class="node" data-role="D03"><rect x="80" y="730" width="210" height="106" stroke="#6f91c4"/><text class="small" x="94" y="754">D03 · east</text><text class="office" x="94" y="781">商税使</text><text class="holder" x="94" y="806">程隽</text><text class="mandate" x="94" y="826">确认商队税额与通行凭据</text><title>商税使：程隽。确认商队税额与通行凭据</title></g>
+<g class="node" data-role="C01"><rect x="600" y="365" width="210" height="106" stroke="#c99c55"/><text class="small" x="614" y="389">C01 · court</text><text class="office" x="614" y="416">执政者</text><text class="holder" x="614" y="441">阙临川</text><text class="mandate" x="614" y="461">对外立约、对内发令，并…</text><title>执政者：阙临川。对外立约、对内发令，并承担最终政治责任</title></g>
+<g class="node" data-role="C02"><rect x="850" y="365" width="210" height="106" stroke="#c99c55"/><text class="small" x="864" y="389">C02 · court</text><text class="office" x="864" y="416">议政长</text><text class="holder" x="864" y="441">晏宁</text><text class="mandate" x="864" y="461">召集议政，要求重大承诺…</text><title>议政长：晏宁。召集议政，要求重大承诺留下议决记录</title></g>
+<g class="node" data-role="C03"><rect x="1100" y="365" width="210" height="106" stroke="#c99c55"/><text class="small" x="1114" y="389">C03 · court</text><text class="office" x="1114" y="416">约籍官</text><text class="holder" x="1114" y="441">褚原</text><text class="mandate" x="1114" y="461">管理对外约文、期限与履…</text><title>约籍官：褚原。管理对外约文、期限与履约证明</title></g>
+<g class="node" data-role="C04"><rect x="600" y="535" width="210" height="106" stroke="#c99c55"/><text class="small" x="614" y="559">C04 · court</text><text class="office" x="614" y="586">水务总领</text><text class="holder" x="614" y="611">乔湛</text><text class="mandate" x="614" y="631">分配城中水量并申报缺口</text><title>水务总领：乔湛。分配城中水量并申报缺口</title></g>
+<g class="node" data-role="C05"><rect x="850" y="535" width="210" height="106" stroke="#c99c55"/><text class="small" x="864" y="559">C05 · court</text><text class="office" x="864" y="586">边防主将</text><text class="holder" x="864" y="611">戚野</text><text class="mandate" x="864" y="631">调守军、报告边境实际压…</text><title>边防主将：戚野。调守军、报告边境实际压力</title></g>
+<g class="node" data-role="C06"><rect x="1100" y="535" width="210" height="106" stroke="#c99c55"/><text class="small" x="1114" y="559">C06 · court</text><text class="office" x="1114" y="586">法司长</text><text class="holder" x="1114" y="611">穆霜</text><text class="mandate" x="1114" y="631">受理越权、伪造与失约争…</text><title>法司长：穆霜。受理越权、伪造与失约争讼</title></g>
+<g class="node" data-role="P01"><rect x="470" y="815" width="210" height="106" stroke="#58aaa0"/><text class="small" x="484" y="839">P01 · city</text><text class="office" x="484" y="866">校时署掌案</text><text class="holder" x="484" y="891">陆鸣珂</text><text class="mandate" x="484" y="911">校验官漏、封存官箭、签…</text><title>校时署掌案：陆鸣珂。校验官漏、封存官箭、签押时刻记录</title></g>
+<g class="node" data-role="P02"><rect x="720" y="815" width="210" height="106" stroke="#58aaa0"/><text class="small" x="734" y="839">P02 · city</text><text class="office" x="734" y="866">司更人</text><text class="holder" x="734" y="891">岑照</text><text class="mandate" x="734" y="911">现场观漏、报更、提出复…</text><title>司更人：岑照。现场观漏、报更、提出复核异议</title></g>
+<g class="node" data-role="P03"><rect x="970" y="815" width="210" height="106" stroke="#58aaa0"/><text class="small" x="984" y="839">P03 · city</text><text class="office" x="984" y="866">公档守籍</text><text class="holder" x="984" y="891">程缄</text><text class="mandate" x="984" y="911">保管可供追溯的官令与校…</text><title>公档守籍：程缄。保管可供追溯的官令与校时副本</title></g>
+<g class="node" data-role="P04"><rect x="1220" y="815" width="210" height="106" stroke="#58aaa0"/><text class="small" x="1234" y="839">P04 · city</text><text class="office" x="1234" y="866">水户行首</text><text class="holder" x="1234" y="891">陶苇</text><text class="mandate" x="1234" y="911">代表取水、递水者核对水…</text><title>水户行首：陶苇。代表取水、递水者核对水务时刻与损失</title></g>
+<g class="node" data-role="P05"><rect x="600" y="1000" width="210" height="106" stroke="#58aaa0"/><text class="small" x="614" y="1024">P05 · city</text><text class="office" x="614" y="1051">商路行首</text><text class="holder" x="614" y="1076">纪连山</text><text class="mandate" x="614" y="1096">代表城中商队确认通行与…</text><title>商路行首：纪连山。代表城中商队确认通行与供给安排</title></g>
+<g class="node" data-role="P06"><rect x="1050" y="1000" width="210" height="106" stroke="#58aaa0"/><text class="small" x="1064" y="1024">P06 · city</text><text class="office" x="1064" y="1051">城民议席主持</text><text class="holder" x="1064" y="1076">乐蘅</text><text class="mandate" x="1064" y="1096">召集受影响住户听证并记…</text><title>城民议席主持：乐蘅。召集受影响住户听证并记录异议</title></g>
+<g class="node" data-role="N01"><rect x="1630" y="390" width="210" height="106" stroke="#c47770"/><text class="small" x="1644" y="414">N01 · north</text><text class="office" x="1644" y="441">北方正使</text><text class="holder" x="1644" y="466">萨迦</text><text class="mandate" x="1644" y="486">提出本方边地与通行要求</text><title>北方正使：萨迦。提出本方边地与通行要求</title></g>
+<g class="node" data-role="N02"><rect x="1630" y="560" width="210" height="106" stroke="#c47770"/><text class="small" x="1644" y="584">N02 · north</text><text class="office" x="1644" y="611">北境军帐代表</text><text class="holder" x="1644" y="636">阿迟</text><text class="mandate" x="1644" y="656">控制边地兵力与休战执行</text><title>北境军帐代表：阿迟。控制边地兵力与休战执行</title></g>
+<g class="node" data-role="N03"><rect x="1630" y="730" width="210" height="106" stroke="#c47770"/><text class="small" x="1644" y="754">N03 · north</text><text class="office" x="1644" y="781">畜市通事</text><text class="holder" x="1644" y="806">伊勒</text><text class="mandate" x="1644" y="826">确认牲畜、粮盐和互市约…</text><title>畜市通事：伊勒。确认牲畜、粮盐和互市约定</title></g>
+</svg></div><aside id="panel"><h2>读图方法</h2><p>点一个岗位，查看其现任者与直接契约；点一条连线，查看双方义务、凭据和违约后果。关系未定稿。</p><div class="chips" id="filters"></div><p class="muted">背景年代分段：建约、扩张、承压、改制、裂约、重订、余响。后六段尚未填写任职者，不沿用第1年的姓名。</p><h3>岗位索引</h3><ul class="role-list" id="roles"></ul></aside></main>
+<script type="application/json" id="data">{"title": "漏刻：答伦城权力岗位与直接契约", "place_name": {"written": "答伦", "form": "东来文书的汉字记音", "local_name": null, "working_sound": "ta-rən", "certainty": "架空创作暂名"}, "status": "架空世界观提案，尚非定稿", "snapshot": "纪元第1年；只代表开篇时代的一个切面", "eras": [{"id": "E1", "years": "1—100", "label": "建约期"}, {"id": "E2", "years": "101—200", "label": "扩张期"}, {"id": "E3", "years": "201—300", "label": "承压期"}, {"id": "E4", "years": "301—400", "label": "改制期"}, {"id": "E5", "years": "401—500", "label": "裂约期"}, {"id": "E6", "years": "501—600", "label": "重订期"}, {"id": "E7", "years": "601—700", "label": "余响期"}], "factions": [{"id": "heaven", "name": "天庭", "color": "#927bc4"}, {"id": "court", "name": "绿洲王廷", "color": "#c99c55"}, {"id": "city", "name": "城中机构与民间", "color": "#58aaa0"}, {"id": "east", "name": "澜朝 · 农耕王朝", "color": "#6f91c4"}, {"id": "north", "name": "厄兰诸帐 · 游牧联盟", "color": "#c47770"}], "offices": [{"id": "H01", "faction": "heaven", "title": "司律", "holder": "衡微", "power": "解释天庭契约的适用边界", "x": 550, "y": 100}, {"id": "H02", "faction": "heaven", "title": "司漏", "holder": "观玄", "power": "监督与时辰相关的天庭执行程序", "x": 800, "y": 100}, {"id": "H03", "faction": "heaven", "title": "司契", "holder": "云缄", "power": "保管人天之间的约文与变更记录", "x": 1050, "y": 100}, {"id": "H04", "faction": "heaven", "title": "巡界使", "holder": "雪衡", "power": "核查天庭授权是否越界", "x": 1300, "y": 100}, {"id": "D01", "faction": "east", "title": "东来正使", "holder": "梁朔", "power": "提出本方的通道与供给要求", "x": 80, "y": 390}, {"id": "D02", "faction": "east", "title": "东境军府代表", "holder": "傅观", "power": "控制边境驻军与护路承诺", "x": 80, "y": 560}, {"id": "D03", "faction": "east", "title": "商税使", "holder": "程隽", "power": "确认商队税额与通行凭据", "x": 80, "y": 730}, {"id": "C01", "faction": "court", "title": "执政者", "holder": "阙临川", "power": "对外立约、对内发令，并承担最终政治责任", "x": 600, "y": 365}, {"id": "C02", "faction": "court", "title": "议政长", "holder": "晏宁", "power": "召集议政，要求重大承诺留下议决记录", "x": 850, "y": 365}, {"id": "C03", "faction": "court", "title": "约籍官", "holder": "褚原", "power": "管理对外约文、期限与履约证明", "x": 1100, "y": 365}, {"id": "C04", "faction": "court", "title": "水务总领", "holder": "乔湛", "power": "分配城中水量并申报缺口", "x": 600, "y": 535}, {"id": "C05", "faction": "court", "title": "边防主将", "holder": "戚野", "power": "调守军、报告边境实际压力", "x": 850, "y": 535}, {"id": "C06", "faction": "court", "title": "法司长", "holder": "穆霜", "power": "受理越权、伪造与失约争讼", "x": 1100, "y": 535}, {"id": "P01", "faction": "city", "title": "校时署掌案", "holder": "陆鸣珂", "power": "校验官漏、封存官箭、签押时刻记录", "x": 470, "y": 815}, {"id": "P02", "faction": "city", "title": "司更人", "holder": "岑照", "power": "现场观漏、报更、提出复核异议", "x": 720, "y": 815}, {"id": "P03", "faction": "city", "title": "公档守籍", "holder": "程缄", "power": "保管可供追溯的官令与校时副本", "x": 970, "y": 815}, {"id": "P04", "faction": "city", "title": "水户行首", "holder": "陶苇", "power": "代表取水、递水者核对水务时刻与损失", "x": 1220, "y": 815}, {"id": "P05", "faction": "city", "title": "商路行首", "holder": "纪连山", "power": "代表城中商队确认通行与供给安排", "x": 600, "y": 1000}, {"id": "P06", "faction": "city", "title": "城民议席主持", "holder": "乐蘅", "power": "召集受影响住户听证并记录异议", "x": 1050, "y": 1000}, {"id": "N01", "faction": "north", "title": "北方正使", "holder": "萨迦", "power": "提出本方边地与通行要求", "x": 1630, "y": 390}, {"id": "N02", "faction": "north", "title": "北境军帐代表", "holder": "阿迟", "power": "控制边地兵力与休战执行", "x": 1630, "y": 560}, {"id": "N03", "faction": "north", "title": "畜市通事", "holder": "伊勒", "power": "确认牲畜、粮盐和互市约定", "x": 1630, "y": 730}], "contracts": [{"id": "K01", "a": "H01", "b": "H02", "kind": "天庭授权", "name": "司律授界", "a_duty": "写明司漏可执行的边界", "b_duty": "按边界操作并留痕", "proof": "授权条目与执行日志", "breach": "越界即交巡界使复核"}, {"id": "K02", "a": "H03", "b": "C01", "kind": "人天立约", "name": "王廷与天庭的条件约", "a_duty": "交付可核对的约文及限制", "b_duty": "代表王廷作出承诺，公布或隐瞒的责任另追", "proof": "双方持有的约本", "breach": "违约后果未定；不得预设以水或保护交换"}, {"id": "K03", "a": "H04", "b": "H03", "kind": "天庭监察", "name": "约文复核", "a_duty": "追查授权或约文变更是否越界", "b_duty": "开放变更记录", "proof": "约文版本和巡查印记", "breach": "复核结果可阻止继续执行；细则待定"}, {"id": "K04", "a": "C01", "b": "C02", "kind": "内部授权", "name": "重大承诺议决", "a_duty": "提交承诺、期限与预计代价", "b_duty": "召集议决并记载异议", "proof": "议决簿", "breach": "未议决的命令可遭法司质疑"}, {"id": "K05", "a": "C01", "b": "C03", "kind": "任命与保管", "name": "约籍保管令", "a_duty": "给出合法签署的约文", "b_duty": "保管正副本并提示到期", "proof": "封签、收发簿", "breach": "缺失版本引发追查"}, {"id": "K06", "a": "C01", "b": "C04", "kind": "资源命令", "name": "水额与时刻令", "a_duty": "明确水务目标与优先次序", "b_duty": "报告实际可供水量和分配后果", "proof": "水额账与汲水刻牌", "breach": "不得用模糊的总额掩盖户别损失"}, {"id": "K07", "a": "C01", "b": "C05", "kind": "军令", "name": "边防报险", "a_duty": "给出可执行的守边命令", "b_duty": "如实报告兵力、期限与风险", "proof": "军报与交接令", "breach": "瞒报使对外承诺失去依据"}, {"id": "K08", "a": "C01", "b": "C06", "kind": "司法制衡", "name": "王令审查", "a_duty": "容许法司查验命令来源", "b_duty": "审理越权和伪造，不替王廷决定外交", "proof": "判牍与签押", "breach": "越权命令可暂缓，执行方式待定"}, {"id": "K09", "a": "C01", "b": "P01", "kind": "行政命令", "name": "官时校验令", "a_duty": "给出需要执行的报更依据", "b_duty": "核验漏壶与官箭，记录无法核实之处", "proof": "官箭封检簿", "breach": "未经核验的更点不得冒充实测"}, {"id": "K10", "a": "P01", "b": "P02", "kind": "职务交接", "name": "校时与报更", "a_duty": "交付器具、校验结果和命令副本", "b_duty": "现场报更并记录偏差", "proof": "双人签押的更簿", "breach": "任一方拒签就触发复核"}, {"id": "K11", "a": "P01", "b": "P03", "kind": "存证", "name": "官时副本封存", "a_duty": "当日交出校验原始记录", "b_duty": "保管不可追改的副本，供争议时核对", "proof": "封泥、收件时刻", "breach": "缺页或延交须公开登记"}, {"id": "K12", "a": "P02", "b": "P04", "kind": "公共告时", "name": "更点与水点告示", "a_duty": "按可核验时刻公开报更", "b_duty": "反馈水户收到更点后的实际损失", "proof": "更簿与水户记号", "breach": "时刻冲突可由水户提出复核"}, {"id": "K13", "a": "C04", "b": "P04", "kind": "供水分配", "name": "水额履行", "a_duty": "公布各水点的数量和开放时刻", "b_duty": "回报到水、缺口与受影响住户", "proof": "水牌、取水名簿", "breach": "缺额先公示后追责，不由水户默默吞下"}, {"id": "K14", "a": "P04", "b": "P06", "kind": "民间委托", "name": "水户议席", "a_duty": "带来住户证词并可撤回委托", "b_duty": "记载异议，推动公开听证", "proof": "委托记号与听证簿", "breach": "隐去证词则失去代表资格"}, {"id": "K15", "a": "P06", "b": "C02", "kind": "议政接口", "name": "民意送议", "a_duty": "提交受影响者的具体损失", "b_duty": "将异议列入议程并答复", "proof": "两份同文记录", "breach": "不答复即留下可追问的空白"}, {"id": "K16", "a": "D01", "b": "C03", "kind": "对外条约", "name": "东来履约清单", "a_duty": "列明本方要求、期限和相应承诺", "b_duty": "核对王廷能否履行，不能自行加码", "proof": "双方签押的清单", "breach": "新要求须重新议决"}, {"id": "K17", "a": "D02", "b": "C05", "kind": "边境协作", "name": "护路与驻军界限", "a_duty": "说明实际可提供的护路力量", "b_duty": "说明本城可承受的驻军与通道安排", "proof": "军报、边界图", "breach": "越界须先报正使和王廷"}, {"id": "K18", "a": "D03", "b": "P05", "kind": "商路交易", "name": "东来互市账", "a_duty": "按约确认税额、通行凭据", "b_duty": "如实登记商队物资与到期", "proof": "双边商账", "breach": "加税或误期可申请对账"}, {"id": "K19", "a": "N01", "b": "C03", "kind": "对外条约", "name": "北方履约清单", "a_duty": "列明本方要求、期限和相应承诺", "b_duty": "核对王廷能否履行，不能自行加码", "proof": "双方签押的清单", "breach": "新要求须重新议决"}, {"id": "K20", "a": "N02", "b": "C05", "kind": "边境停战", "name": "边帐停战界限", "a_duty": "通报北方军帐的调动与期限", "b_duty": "通报绿洲守军的行动范围", "proof": "双边边报", "breach": "违约需先查明是哪一方越界"}, {"id": "K21", "a": "N03", "b": "P05", "kind": "商路交易", "name": "北方互市账", "a_duty": "按约确认牲畜、粮盐的交割", "b_duty": "记载城中实际供给能力", "proof": "互市双账", "breach": "短缺须明示来源，不转嫁给无签约住户"}, {"id": "K22", "a": "C03", "b": "C02", "kind": "议政信息", "name": "到期与代价报告", "a_duty": "提前提示两方约文冲突及到期日", "b_duty": "议决是否续约或改约", "proof": "到期簿与议决簿", "breach": "隐瞒冲突使议决无效或可争"}, {"id": "K23", "a": "H04", "b": "P03", "kind": "跨界监察", "name": "人间记录调阅", "a_duty": "说明调阅范围与原因", "b_duty": "只提供有授权的副本并留调阅痕迹", "proof": "调阅印记与副本目录", "breach": "越界调阅成为揭示天庭限制的线索"}, {"id": "K24", "a": "P06", "b": "P02", "kind": "民间核验", "name": "公开更点复核请求", "a_duty": "汇集足够具体的失时证词", "b_duty": "复核并说明她实际能决定的范围", "proof": "证词、更簿、复核答复", "breach": "不答复推动争议进入议政或法司"}, {"id": "K25", "a": "P05", "b": "C01", "kind": "行业呈报", "name": "商路损失呈报", "a_duty": "提交误期、断供和商队证据", "b_duty": "答复其与对外承诺的取舍", "proof": "商账与王廷答复", "breach": "不能只以国家需要作无期限的空白授权"}]}</script>
+<script>
+(() => {
+  const data = JSON.parse(document.getElementById('data').textContent);
+  const byRole = Object.fromEntries(data.offices.map(x => [x.id,x]));
+  const byContract = Object.fromEntries(data.contracts.map(x => [x.id,x]));
+  const panel = document.getElementById('panel');
+  const svg = document.querySelector('#canvas svg');
+  let activeFaction = 'all';
+  let selected = null;
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const row = (label,value) => `<div class="detail"><div class="label">${esc(label)}</div><div class="value">${esc(value)}</div></div>`;
+  function clearMarks(){svg.querySelectorAll('.node,.edge').forEach(el=>el.classList.remove('active','off'));}
+  function selectRole(id){
+    selected = {type:'role',id}; activeFaction = 'all'; clearMarks();
+    const related = data.contracts.filter(c=>c.a===id||c.b===id);
+    svg.querySelectorAll('.node').forEach(el=>el.classList.toggle('off',el.dataset.role!==id && !related.some(c=>c.a===el.dataset.role||c.b===el.dataset.role)));
+    svg.querySelectorAll('.edge').forEach(el=>{el.classList.toggle('active',related.some(c=>c.id===el.dataset.contract));el.classList.toggle('off',!related.some(c=>c.id===el.dataset.contract));});
+    svg.querySelector(`[data-role="${id}"]`).classList.add('active');
+    const o=byRole[id];
+    panel.innerHTML=`<h2>${esc(o.title)} · ${esc(o.holder)}</h2><p class="muted">${esc(o.faction)} / ${esc(id)}</p>${row('岗位权限',o.power)}<h3>直接契约（${related.length}）</h3><ul class="role-list">${related.map(c=>`<li><button data-open-contract="${c.id}">${esc(c.id)} ${esc(c.name)} · ${esc(byRole[c.a===id?c.b:c.a].title)}</button></li>`).join('')}</ul><button class="chip" id="back">返回全图</button>`;
+    panel.querySelectorAll('[data-open-contract]').forEach(b=>b.onclick=()=>selectContract(b.dataset.openContract));
+    panel.querySelector('#back').onclick=showIndex;
+  }
+  function selectContract(id){
+    selected={type:'contract',id}; clearMarks();
+    const c=byContract[id];
+    svg.querySelectorAll('.edge').forEach(el=>el.classList.toggle('off',el.dataset.contract!==id));
+    svg.querySelectorAll('.node').forEach(el=>el.classList.toggle('off',el.dataset.role!==c.a&&el.dataset.role!==c.b));
+    svg.querySelector(`[data-contract="${id}"]`).classList.add('active');
+    svg.querySelector(`[data-role="${c.a}"]`).classList.add('active');
+    svg.querySelector(`[data-role="${c.b}"]`).classList.add('active');
+    panel.innerHTML=`<h2>${esc(c.id)} · ${esc(c.name)}</h2><p class="muted">${esc(c.kind)}</p>${row(byRole[c.a].title+' · '+byRole[c.a].holder,c.a_duty)}${row(byRole[c.b].title+' · '+byRole[c.b].holder,c.b_duty)}${row('凭据',c.proof)}${row('违约或争议',c.breach)}<button class="chip" id="goA">查看 ${esc(byRole[c.a].title)}</button> <button class="chip" id="goB">查看 ${esc(byRole[c.b].title)}</button> <button class="chip" id="back">返回全图</button>`;
+    panel.querySelector('#goA').onclick=()=>selectRole(c.a);panel.querySelector('#goB').onclick=()=>selectRole(c.b);panel.querySelector('#back').onclick=showIndex;
+  }
+  function showIndex(){
+    selected=null; clearMarks();
+    panel.innerHTML='<h2>读图方法</h2><p>点一个岗位，查看现任者与直接契约；点一条连线，查看双方义务、凭据和违约后果。所有内容均为架空世界观提案。</p><div class="chips" id="filters"></div><p class="muted">七百年分为七个暂定阶段；此图只显示纪元第1年的任职切面。后续时代需要新增任职记录与契约版本。</p><h3>岗位索引</h3><ul class="role-list" id="roles"></ul>';
+    const filters=panel.querySelector('#filters');
+    [{id:'all',name:'全部'},...data.factions].forEach(f=>{let b=document.createElement('button');b.className='chip'+(activeFaction===f.id?' active':'');b.textContent=f.name;b.onclick=()=>{activeFaction=f.id;showIndex();};filters.appendChild(b);});
+    const list=panel.querySelector('#roles');
+    data.offices.filter(o=>activeFaction==='all'||o.faction===activeFaction).forEach(o=>{let li=document.createElement('li'),b=document.createElement('button');b.textContent=`${o.id} ${o.title} · ${o.holder}`;b.onclick=()=>selectRole(o.id);li.appendChild(b);list.appendChild(li);});
+    if(activeFaction!=='all'){svg.querySelectorAll('.node').forEach(el=>el.classList.toggle('off',byRole[el.dataset.role].faction!==activeFaction));svg.querySelectorAll('.edge').forEach(el=>el.classList.toggle('off',byRole[el.dataset.a].faction!==activeFaction&&byRole[el.dataset.b].faction!==activeFaction));}
+  }
+  svg.querySelectorAll('.node').forEach(el=>el.addEventListener('click',()=>selectRole(el.dataset.role)));
+  svg.querySelectorAll('.edge').forEach(el=>el.addEventListener('click',()=>selectContract(el.dataset.contract)));
+  document.getElementById('export').onclick=()=>{const clone=svg.cloneNode(true);clone.querySelectorAll('.node,.edge').forEach(el=>el.classList.remove('active','off'));const blob=new Blob([new XMLSerializer().serializeToString(clone)],{type:'image/svg+xml'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='漏刻_权力关系图.svg';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
+  showIndex();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+# 环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 系统杂项
+Thumbs.db
+Desktop.ini
+
+# 知识库是生成物。改 kb/、docs/、books/*.md，再跑 scripts/kb.py。
+data/*.duckdb
+data/*.duckdb.wal
+
+# 模型权重放本机，不进仓库
+models/
+
+# 成片、参考片、演示素材
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+clips/**/*.png
+demo/media/
+demo/*.log
+demo/*.filter
+demo/*.ass
+demo/*.command.txt
+demo/*.timeline.txt
+generated_video.sense.json
+
+# 系统字体，不随仓库分发
+fonts/
+
+# 电子书原件。Markdown 正文进仓库，二进制不进。
+books/**/*.epub
+books/**/*.pdf
+books/**/*.azw3
+books/**/*.mobi
+duanju/**/*.epub
+duanju/**/*.pdf

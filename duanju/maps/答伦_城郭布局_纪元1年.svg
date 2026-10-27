@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120" role="img" aria-label="答伦城纪元第1年城郭，按公共服务岗位落位">
+<title>答伦城郭布局·纪元第1年公共服务岗位</title>
+<desc>以楼兰LA城址的不规则小城、斜贯水道和院落群为形态参照。城门、水口与G01至G20席位都是答伦的创作设定。天庭未接入本图。</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f5e7cc"/><stop offset="1" stop-color="#dfc99f"/></linearGradient>
+ <pattern id="reed" width="28" height="30" patternUnits="userSpaceOnUse"><path d="M7 29V6m0 11L2 8m5 13 7-9m10 17V6m0 12-5-7" fill="none" stroke="#78936f" stroke-width="1.6"/></pattern>
+ <pattern id="field" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 21h22M0 10h22M11 0v22" fill="none" stroke="#aa996b" stroke-width="1.1"/></pattern>
+ <filter id="shadow"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#58432f" flood-opacity=".2"/></filter>
+ <style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#473728}.title{font-size:42px;font-weight:800}.sub{font-size:17px;fill:#725c42}.section{font-size:22px;font-weight:700}.place{font-size:18px;font-weight:700}.small{font-size:14px;fill:#65543e}.tiny{font-size:12px;fill:#665745}.wall{fill:none;stroke:#816b50;stroke-width:14;stroke-linejoin:round}.wall2{fill:none;stroke:#c8a678;stroke-width:4}.water{fill:none;stroke:#6b9fa5;stroke-width:27;stroke-linecap:round}.branch{fill:none;stroke:#94b8b8;stroke-width:11;stroke-linecap:round}.road{fill:none;stroke:#b38d61;stroke-width:14;stroke-linecap:round}.lane{fill:none;stroke:#bea071;stroke-width:6;stroke-linecap:round}.box{stroke:#765a3f;stroke-width:3;rx:10}.office{fill:#d1ad78}.civic{fill:#aabd9d}.craft{fill:#d5987a}.guest{fill:#c8b28e}.works{fill:#c9a36a}.house{fill:#d2b586;stroke:#866b4c;stroke-width:1.5}.panel{fill:#faefd9;stroke:#b29570;stroke-width:2;rx:13}.notice{fill:#f3e2c4;stroke:#76583d;stroke-width:3}</style>
+</defs>
+<g id="land" data-era="E1">
+ <rect width="1800" height="1120" fill="url(#paper)"/><rect x="28" y="28" width="1744" height="1064" fill="none" stroke="#81684b" stroke-width="5"/><rect x="41" y="41" width="1718" height="1038" fill="none" stroke="#bea37c" stroke-width="1.5"/>
+ <path d="M55 358Q252 288 457 385L512 568Q288 652 55 591Z" fill="#b6c397" opacity=".52"/><path d="M55 358Q252 288 457 385L512 568Q288 652 55 591Z" fill="url(#reed)"/>
+ <path d="M54 717L367 670L533 963L55 1007Z" fill="url(#field)" opacity=".6"/><path d="M1360 793L1743 725V993H1350Z" fill="url(#field)" opacity=".6"/>
+ <text class="section" x="108" y="328">上游苇柳 · G03</text><text class="small" x="118" y="356">村代表报水，人在城外</text><text class="small" x="113" y="934">城外田与修渠聚落</text><text class="small" x="1456" y="900">下游田渠 · G04</text><text class="tiny" x="1456" y="924">下游代表可要求复查分水</text>
+</g>
+<g id="roads" data-era="E1">
+ <path class="road" d="M891 179V258"/><path class="road" d="M1014 941Q1270 982 1510 970T1764 951"/><path class="road" d="M62 975Q470 956 1014 941"/>
+ <text class="place" x="760" y="198">北方牧道</text><text class="tiny" x="760" y="220">G05 牧帐在城外草场</text><text class="tiny" x="628" y="268">北门外饮畜 · 卸驮</text>
+ <text class="place" x="1508" y="1010">东来驿道</text><text class="place" x="146" y="1010">西行商道</text>
+ <rect class="box guest" x="300" y="248" width="78" height="52" data-post="G10"/><text class="small" x="188" y="236">路标台 G10</text>
+</g>
+<g id="city-wall" data-era="E1" filter="url(#shadow)">
+ <path d="M495 300L887 242L1267 285L1378 795L1164 941L615 947L421 779L436 482Z" fill="#e9d4ac" stroke="#816b50" stroke-width="3"/>
+ <path class="wall" d="M495 300L887 242L1267 285L1378 795L1164 941L615 947L421 779L436 482Z"/><path class="wall2" d="M495 300L887 242L1267 285L1378 795L1164 941L615 947L421 779L436 482Z"/>
+ <rect class="panel" x="842" y="225" width="102" height="42"/><text class="place" x="861" y="253">北门</text>
+ <rect class="panel" x="958" y="921" width="103" height="42"/><text class="place" x="977" y="949">南门</text>
+</g>
+<g id="water-system" data-era="E1">
+ <path class="water" d="M65 424Q255 402 429 430C585 479 691 516 817 556S1075 655 1207 713Q1312 752 1376 774T1742 866"/>
+ <path class="branch" d="M535 467Q590 573 605 718T631 916"/><path class="branch" d="M1373 773Q1451 818 1484 943"/>
+ <circle cx="448" cy="438" r="17" fill="#f3dfba" stroke="#668f92" stroke-width="4"/><circle cx="1369" cy="769" r="17" fill="#f3dfba" stroke="#668f92" stroke-width="4"/>
+ <text class="small" x="335" y="394">入城水口</text><text class="small" x="1388" y="812">出城水口</text><text class="section" x="788" y="528">斜贯主渠</text>
+</g>
+<g id="inner-roads" data-era="E1">
+ <path class="road" d="M890 265Q924 430 960 573T1010 919"/><path class="lane" d="M490 773Q680 731 828 755T1020 797"/><path class="lane" d="M656 346Q679 470 750 565T860 707"/><path class="lane" d="M1124 349Q1035 439 1002 614"/>
+ <path d="M945 565l38 58m-23-64 38 58" stroke="#76583d" stroke-width="9"/><text class="tiny" x="912" y="588">主渠桥</text>
+</g>
+<g id="courtyards" data-era="E1">
+ <text class="section" x="483" y="697">西南密院落</text>
+ <rect class="house" x="485" y="721" width="47" height="35"/><rect class="house" x="544" y="724" width="43" height="34"/><rect class="house" x="497" y="770" width="54" height="34"/><rect class="house" x="562" y="775" width="48" height="36"/>
+ <rect class="house" x="523" y="828" width="47" height="38"/><rect class="house" x="585" y="827" width="45" height="39"/><rect class="house" x="652" y="791" width="46" height="37"/><rect class="house" x="710" y="798" width="41" height="36"/>
+ <rect class="house" x="657" y="847" width="52" height="38"/><rect class="house" x="721" y="851" width="43" height="39"/><rect class="house" x="793" y="848" width="51" height="37"/><rect class="house" x="854" y="852" width="46" height="39"/>
+ <text class="small" x="498" y="918">西南住户小院 · 木骨泥墙</text>
+ <rect class="house" x="1168" y="604" width="44" height="32"/><rect class="house" x="1220" y="606" width="42" height="32"/><rect class="house" x="1176" y="644" width="46" height="32"/><rect class="house" x="1232" y="646" width="40" height="32"/>
+ <text class="small" x="1168" y="578" data-post="G07">租院 G07</text>
+</g>
+<g id="service-posts" data-era="E1" filter="url(#shadow)">
+ <rect class="box guest" x="728" y="292" width="228" height="108" data-post="G09 G17"/><text class="place" x="744" y="322">北门驮站 G09</text><text class="small" x="744" y="348">卸驮、借畜、报余位</text><text class="small" x="744" y="374" data-post="G17">粮情席 G17</text><text class="tiny" x="744" y="392">可售、私存、在途分开报</text>
+ <rect class="box works" x="972" y="318" width="128" height="72" data-post="G16"/><text class="place" x="986" y="348">修具 G16</text><text class="tiny" x="986" y="372">交工与稀缺料</text>
+ <rect class="box civic" x="500" y="368" width="210" height="86" data-post="G08"/><text class="place" x="516" y="400">渠首水工 G08</text><text class="small" x="516" y="426">查堵、分水</text><text class="tiny" x="516" y="446">不能自定补偿</text>
+ <rect class="box craft" x="748" y="414" width="188" height="72" data-post="G11"/><text class="place" x="764" y="444">寄存仓 G11</text><text class="small" x="764" y="470">封记核重；私货另计</text>
+ <path class="box works" d="M1108 315l88-17 80 60-31 78-114 1Z" data-post="G15"/><text class="place" x="1124" y="378">修缮场</text><text class="small" x="1136" y="404">G15 桥渠火患</text>
+ <rect class="box guest" x="1052" y="468" width="214" height="84" data-post="G19"/><text class="place" x="1068" y="500">客馆 G19</text><text class="small" x="1068" y="526">床位、灶位、火源</text><text class="tiny" x="1068" y="546" data-post="G20">G20 无署，在此候见</text>
+ <rect class="box civic" x="500" y="536" width="200" height="68" data-post="G06"/><text class="place" x="516" y="564">住户议棚 G06</text><text class="small" x="516" y="590">饮水、粮价、街道</text>
+ <rect class="box office" x="688" y="618" width="248" height="112" data-post="G01 G02"/><text class="place" x="706" y="648">王廷复合院</text><text class="small" x="706" y="674">G01 城主 · 内院执行</text><text class="small" x="706" y="698">G02 城议 · 外院公开</text><text class="tiny" x="706" y="720">异议、期限与凭据留在外院</text>
+ <rect class="box craft" x="1064" y="718" width="220" height="86" data-post="G14"/><text class="place" x="1080" y="750">仲裁院 G14</text><text class="small" x="1080" y="776">核凭据与证人</text><text class="tiny" x="1080" y="796">涉案则回避</text>
+ <rect class="notice" x="1004" y="612" width="92" height="46" rx="8"/><text class="tiny" x="1016" y="632">桥头告示</text><text class="tiny" x="1016" y="650">容量 · 临时令</text>
+ <rect class="box guest" x="1048" y="820" width="176" height="78" data-post="G12 G13"/><text class="place" x="1062" y="846">南门市集</text><text class="small" x="1062" y="868">G12 计量复秤</text><text class="small" x="1062" y="888">G13 译述留记</text>
+ <circle cx="611" cy="512" r="15" fill="#a4c4c3" stroke="#628d92" stroke-width="4"/><text class="small" x="636" y="498">人饮配水口</text><text class="tiny" x="636" y="516">归 G08，不饮畜</text>
+ <text class="tiny" x="960" y="286" data-post="G18">G18</text><text class="tiny" x="1072" y="978" data-post="G18">G18 · 城外亦可卸驮</text>
+</g>
+<g id="notes">
+ <rect class="panel" x="77" y="58" width="980" height="118"/><text class="title" x="102" y="109">答伦城郭布局</text><text class="sub" x="103" y="147">纪元第 1 年 · 公共服务岗位落位 · 楼兰只提供城址形态 · 非遗址复原</text>
+ <rect class="panel" x="1424" y="168" width="312" height="520"/><text class="section" x="1444" y="202">岗位落点</text>
+ <text class="small" x="1444" y="232">城内</text>
+ <text class="tiny" x="1444" y="254">G01 城主内院</text>
+ <text class="tiny" x="1444" y="274">G02 城议外院</text>
+ <text class="tiny" x="1444" y="294">G06 住户议棚</text>
+ <text class="tiny" x="1444" y="314">G08 渠首水工</text>
+ <text class="tiny" x="1444" y="334">G09 北门驮站</text>
+ <text class="tiny" x="1444" y="354">G11 寄存仓</text>
+ <text class="tiny" x="1444" y="374">G12 G13 市集</text>
+ <text class="tiny" x="1444" y="394">G14 仲裁院</text>
+ <text class="tiny" x="1444" y="414">G15 修缮场</text>
+ <text class="tiny" x="1444" y="434">G16 修具作坊</text>
+ <text class="tiny" x="1444" y="454">G17 粮情席</text>
+ <text class="tiny" x="1444" y="474">G19 客馆</text>
+ <text class="small" x="1604" y="232">城外与来客</text>
+ <text class="tiny" x="1604" y="254">G03 上游村</text>
+ <text class="tiny" x="1604" y="274">G04 下游村</text>
+ <text class="tiny" x="1604" y="294">G05 牧帐</text>
+ <text class="tiny" x="1604" y="314">G07 租院</text>
+ <text class="tiny" x="1604" y="334">G10 路标台</text>
+ <text class="tiny" x="1604" y="354">G18 南北门</text>
+ <text class="tiny" x="1604" y="374">G20 候于客馆</text>
+ <text class="small" x="1604" y="408">读图</text>
+ <text class="tiny" x="1604" y="430">人饮在城内</text>
+ <text class="tiny" x="1604" y="450">饮畜在北门外</text>
+ <text class="tiny" x="1604" y="470">私仓与粮账分开</text>
+ <text class="tiny" x="1604" y="490">桥头只张示</text>
+ <text class="tiny" x="1604" y="510">高地不是天庭</text>
+ <text class="tiny" x="1604" y="530">人选尚未指定</text>
+ <text class="tiny" x="1444" y="560">水自西北入、东南出。门、渠、院落</text>
+ <text class="tiny" x="1444" y="580">与岗位都是创作，不是楼兰机构复原。</text>
+ <text class="tiny" x="1444" y="600">城心约 10—12 公顷，约 1500 人。</text>
+ <text class="tiny" x="1444" y="660">天庭未接入。计时院不占城郭席位。</text>
+ <rect class="panel" x="75" y="1028" width="1320" height="67"/>
+ <rect class="box office" x="96" y="1048" width="22" height="22"/><text class="small" x="128" y="1066">城主 / 城议</text>
+ <rect class="box civic" x="310" y="1048" width="22" height="22"/><text class="small" x="342" y="1066">水工 / 住户</text>
+ <rect class="box craft" x="530" y="1048" width="22" height="22"/><text class="small" x="562" y="1066">仓务 / 仲裁</text>
+ <rect class="box guest" x="760" y="1048" width="22" height="22"/><text class="small" x="792" y="1066">驮运 / 客馆 / 市集</text>
+ <rect class="box works" x="1048" y="1048" width="22" height="22"/><text class="small" x="1080" y="1066">修缮 / 修具</text>
+</g>
+</svg>

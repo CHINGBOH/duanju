@@ -1,0 +1,404 @@
+# 资料登记表：每个进库的 Markdown 文件都要在这里登记一次。
+#
+# kind（资料类型）：
+#   剧本     —— 剧本、剧本选段、分场动作谱
+#   理论     —— 电影 / 戏剧 / 喜剧 / 心理学理论
+#   技术     —— 摄影、构图、分镜、剪辑等操作技术
+#   史料     —— 历史、文书、政治文献
+#   文学     —— 小说、故事全文
+#   工作流   —— 面向 AI 短剧生产的方法、模板、范例
+#
+# provenance（来源可信度）——引用、喂给 AI 之前先看这一栏：
+#   原文     —— 公版原著全文（古登堡等），可直接引用
+#   全文     —— 用户放入的全书文本，含版权期内的书和扫描 OCR。可检索，引原句要回原书核对
+#   摘要     —— 对原著的摘要、转述，不是原文，引原句要回原书核对
+#   AI编写   —— 由 AI 编写的解读或指南，剧本里的台词也是改写，不是原剧本
+#
+# tags：整本书的领域标签，build 时打到该书每一块上（方法记为 source）。
+#       标签名必须先在 kb/tags.yaml 里定义。
+#
+# 没登记的 .md 也会进库，此时 kind=未分类、provenance=未知。
+
+- path: books/Cao_Yu_Thunderstorm_雷雨_原著全剧本.md
+  title: 雷雨（四幕悲剧完整剧本）
+  author: 曹禺
+  year: 1934
+  kind: 剧本
+  provenance: 原文
+  note: 曹禺中国现代话剧巅峰悲剧四幕完整全本文学剧本
+
+- path: books/Cao_Yu_Thunderstorm_雷雨.md
+  title: 雷雨（结构拆解与短剧转化）
+  author: 曹禺
+  year: 1934
+  kind: 剧本
+  provenance: AI编写
+  note: 现代短剧冲突机制拆解与节拍映射；完整全本剧本文学原文见 Cao_Yu_Thunderstorm_雷雨_原著全剧本.md
+
+- path: books/Lao_She_Teahouse_茶馆_全本.md
+  title: 茶馆（三幕全本）
+  author: 老舍
+  year: 1957
+  kind: 剧本
+  provenance: 原文
+  note: 老舍经典话剧三幕剧本全文，中国大陆已进入公有领域
+
+- path: books/Lao_She_Teahouse_茶馆.md
+  title: 茶馆（结构拆解与选段改写）
+  author: 老舍
+  year: 1957
+  kind: 剧本
+  provenance: AI编写
+  note: 台词为转述改写；全本原文已入库为 Lao_She_Teahouse_茶馆_全本.md
+
+- path: books/Shakespeare_Hamlet_朱生豪中译全本.md
+  title: 哈姆雷特（朱生豪五幕中译全本）
+  author: William Shakespeare / 朱生豪 译
+  year: 1600
+  kind: 剧本
+  provenance: 原文
+  note: 莎翁四大悲剧之首，朱生豪经典五幕汉译全本，公有领域
+
+- path: books/Shakespeare_Hamlet_English_Full.md
+  title: Hamlet, Prince of Denmark (English Full Text)
+  author: William Shakespeare
+  year: 1600
+  kind: 剧本
+  provenance: 原文
+  note: Complete unabridged Project Gutenberg edition
+
+- path: books/Shakespeare_Macbeth_English_Full.md
+  title: The Tragedy of Macbeth (English Full Text)
+  author: William Shakespeare
+  year: 1606
+  kind: 剧本
+  provenance: 原文
+  note: Complete unabridged Project Gutenberg edition
+
+- path: books/Shakespeare_Othello_English_Full.md
+  title: The Tragedy of Othello, the Moor of Venice (English Full Text)
+  author: William Shakespeare
+  year: 1603
+  kind: 剧本
+  provenance: 原文
+  note: Complete unabridged Project Gutenberg edition
+
+- path: books/Shakespeare_Classics_Hamlet_Macbeth.md
+  title: 莎士比亚（哈姆雷特 / 麦克白 / 奥赛罗）拆解
+  author: William Shakespeare
+  year: 1600
+  kind: 剧本
+  provenance: AI编写
+  note: 现代戏剧冲突拆解与改写；中英文公版全本已全部入库
+
+- path: books/Charlie_Chaplin_Visual_Scenarios_卓别林视觉动作剧本.md
+  title: 卓别林视觉动作谱（摩登时代 / 城市之光 / 大独裁者）
+  author: Charlie Chaplin
+  year: 1936
+  kind: 剧本
+  provenance: AI编写
+  note: 动作谱是根据影片画面整理的；《大独裁者》演讲为中译，影片仍受版权保护
+
+- path: books/Charlie_Chaplin_My_Wonderful_Visit.md
+  title: My Wonderful Visit
+  author: Charlie Chaplin
+  year: 1922
+  kind: 理论
+  provenance: 原文
+  note: 卓别林游记，不是剧本
+
+- path: books/Aristotle_Poetics.md
+  title: 诗学 Poetics
+  author: Aristotle
+  year: -335
+  kind: 理论
+  provenance: 原文
+
+- path: books/Henri_Bergson_Laughter.md
+  title: 笑 Laughter
+  author: Henri Bergson
+  year: 1900
+  kind: 理论
+  provenance: 原文
+
+- path: books/Sigmund_Freud_Wit_and_its_Relation_to_the_Unconscious.md
+  title: 诙谐及其与潜意识的关系
+  author: Sigmund Freud
+  year: 1905
+  kind: 理论
+  provenance: 原文
+
+- path: books/Hugo_Munsterberg_The_Photoplay_A_Psychological_Study.md
+  title: The Photoplay
+  author: Hugo Münsterberg
+  year: 1916
+  kind: 理论
+  provenance: 原文
+
+- path: books/Vachel_Lindsay_The_Art_of_the_Moving_Picture.md
+  title: The Art of the Moving Picture
+  author: Vachel Lindsay
+  year: 1915
+  kind: 理论
+  provenance: 原文
+
+- path: books/V_I_Pudovkin_Film_Technique_and_Film_Acting.md
+  title: Film Technique and Film Acting
+  author: V. I. Pudovkin
+  year: 1929
+  kind: 技术
+  provenance: 原文
+
+- path: books/Henry_Rankin_Poore_Pictorial_Composition.md
+  title: Pictorial Composition
+  author: Henry Rankin Poore
+  year: 1903
+  kind: 技术
+  provenance: 原文
+
+- path: books/Peter_Henry_Emerson_Naturalistic_Photography.md
+  title: Naturalistic Photography
+  author: P. H. Emerson
+  year: 1889
+  kind: 技术
+  provenance: 原文
+
+- path: books/William_Henry_Fox_Talbot_The_Pencil_of_Nature.md
+  title: The Pencil of Nature
+  author: W. H. F. Talbot
+  year: 1844
+  kind: 技术
+  provenance: 原文
+
+- path: books/Andre_Bazin_What_Is_Cinema.md
+  title: 电影是什么
+  author: André Bazin
+  year: 1958
+  kind: 理论
+  provenance: 摘要
+
+- path: books/Christian_Metz_Film_Language.md
+  title: 电影语言
+  author: Christian Metz
+  year: 1968
+  kind: 理论
+  provenance: 摘要
+
+- path: books/Francois_Truffaut_Hitchcock_Truffaut.md
+  title: 希区柯克与特吕弗对话录
+  author: François Truffaut
+  year: 1966
+  kind: 理论
+  provenance: 摘要
+
+- path: books/Joseph_V_Mascelli_The_Five_Cs_of_Cinematography.md
+  title: 电影摄影五C
+  author: Joseph V. Mascelli
+  year: 1965
+  kind: 技术
+  provenance: 摘要
+
+- path: books/Robert_Bresson_Notes_on_the_Cinematographer.md
+  title: 电影书写札记
+  author: Robert Bresson
+  year: 1975
+  kind: 理论
+  provenance: 摘要
+
+- path: books/Sergei_Eisenstein_Film_Form_and_Film_Sense.md
+  title: 电影形式与电影感
+  author: Sergei Eisenstein
+  year: 1949
+  kind: 理论
+  provenance: 摘要
+
+- path: books/Walter_Murch_In_the_Blink_of_an_Eye.md
+  title: 眨眼之间
+  author: Walter Murch
+  year: 2001
+  kind: 技术
+  provenance: 摘要
+
+- path: docs/AI短剧全流程编剧与提示词实战框架.md
+  title: AI 短剧全流程编剧与提示词框架
+  kind: 工作流
+  provenance: AI编写
+
+- path: docs/故事脚本与分镜技术实战指南.md
+  title: 故事脚本与分镜技术
+  kind: 技术
+  provenance: AI编写
+
+- path: docs/舞台话剧经典理论与戏剧力学指南.md
+  title: 舞台话剧理论与戏剧力学
+  kind: 理论
+  provenance: AI编写
+
+- path: docs/世界经典喜剧理论与大师技法指南.md
+  title: 喜剧理论与大师技法
+  kind: 理论
+  provenance: AI编写
+
+- path: docs/电影工业核心体系与经典理论全景指南.md
+  title: 电影工业体系与经典理论
+  kind: 理论
+  provenance: AI编写
+
+- path: docs/电影摄影技术实战指南.md
+  title: 电影摄影技术
+  kind: 技术
+  provenance: AI编写
+
+- path: docs/摄影与摄像技术经典理论与实战规范.md
+  title: 摄影与摄像技术规范
+  kind: 技术
+  provenance: AI编写
+
+- path: docs/视听感知科学与神经电影学指南.md
+  title: 视听感知科学与神经电影学
+  kind: 理论
+  provenance: AI编写
+
+- path: docs/视听语言笔记.md
+  title: 视听语言笔记
+  kind: 技术
+  provenance: AI编写
+
+- path: books/Inoue_Yasushi_楼兰.md
+  title: 楼兰
+  author: 井上靖
+  year: 1958
+  kind: 文学
+  provenance: 全文
+  tags: [西域史, 文学原著]
+  note: 小说，不是史书。举国弃湖、鄯善意为新水、河龙，都是虚构。
+
+- path: books/楼兰六百年.md
+  title: 楼兰六百年
+  author: 雍州节度使
+  kind: 史料
+  provenance: 全文
+  tags: [西域史]
+  note: 通俗史。诏令引自史书，场面和心理是作者补写。有一处把元凤四年误写成汉宣帝。
+
+- path: books/Frankopan_丝绸之路.md
+  title: 丝绸之路：一部全新的世界史
+  author: 彼得·弗兰科潘
+  year: 2015
+  kind: 史料
+  provenance: 全文
+  tags: [西域史]
+  note: 世界史。正文几乎不写楼兰，只把敦煌写成南北两道的分岔。
+
+- path: books/Winock_自由的声音.md
+  title: 自由的声音
+  author: 米歇尔·维诺克
+  kind: 史料
+  provenance: 全文
+  tags: [法国史]
+  note: 大革命后的法国知识分子。与楼兰、短剧技法无关。
+
+- path: books/Burrow_佉卢文书译文集.md
+  title: 新疆出土佉卢文书译文集
+  author: Thomas Burrow / 刘文锁 译注
+  kind: 史料
+  provenance: 全文
+  tags: [西域史]
+  note: 扫描 OCR。尼雅等地佉卢文书的英译中译。错字要回原书核对。
+
+- path: books/McKee_故事.md
+  title: 故事：材质、结构、风格和银幕剧作的原理
+  author: 罗伯特·麦基
+  kind: 理论
+  provenance: 全文
+  tags: [编剧原理]
+  note: 版权期内全书，供检索。引原句要回原书核对。
+
+- path: books/Egri_编剧的艺术.md
+  title: 编剧的艺术
+  author: 拉约什·埃格里
+  kind: 理论
+  provenance: 全文
+  tags: [编剧原理]
+  note: 版权期内全书，供检索。引原句要回原书核对。
+
+- path: books/King_肖申克的救赎.md
+  title: 肖申克的救赎
+  author: 斯蒂芬·金
+  kind: 文学
+  provenance: 全文
+  tags: [文学原著]
+  note: 中篇小说全文。版权期内，供检索。
+
+- path: books/Norman_设计心理学.md
+  title: 设计心理学
+  author: 唐纳德·A·诺曼
+  kind: 理论
+  provenance: 全文
+  tags: [设计心理]
+  note: 四卷合集。版权期内全书，供检索。
+
+- path: books/Block_以眼说话.md
+  title: 以眼说话：影像视觉原理及应用
+  author: 布鲁斯·布洛克
+  kind: 技术
+  provenance: 全文
+  tags: [视听语法]
+  note: 扫描 OCR。图多，文字是图注和正文识别结果。
+
+- path: books/Cristiano_分镜头脚本设计.md
+  title: 分镜头脚本设计教程
+  author: 乔瑟·克里斯提亚诺
+  kind: 技术
+  provenance: 全文
+  tags: [分镜设计]
+  note: 扫描 OCR。以图为主，文字不完整。
+
+- path: books/Williams_原动画基础教程.md
+  title: 原动画基础教程
+  author: 理查德·威廉姆斯
+  kind: 技术
+  provenance: 全文
+  tags: [动画原理]
+  note: 扫描 OCR。以图为主，文字不完整。
+
+- path: books/Lauricella_理解人体形态.md
+  title: 理解人体形态
+  author: 米歇尔·洛里切拉
+  kind: 技术
+  provenance: 全文
+  tags: [人体形态]
+  note: 扫描 OCR。以图为主，文字不完整。
+
+- path: books/Arijon_电影语言的语法.md
+  title: 电影语言的语法
+  author: 丹尼艾尔·阿里洪
+  kind: 技术
+  provenance: 全文
+  tags: [视听语法]
+  note: 扫描 OCR。插图修订版。
+
+- path: books/Katz_电影镜头设计.md
+  title: 电影镜头设计：从构思到银幕
+  author: 史蒂文·卡茨
+  kind: 技术
+  provenance: 全文
+  tags: [视听语法]
+  note: 扫描 OCR。原书 Film Directing Shot by Shot。
+
+- path: books/Murch_眨眼之间_全文.md
+  title: 眨眼之间（第2版全文）
+  author: 沃尔特·默奇
+  year: 2001
+  kind: 技术
+  provenance: 全文
+  tags: [剪辑原理]
+  note: 扫描 OCR，分辨率低。摘要版仍是 Walter_Murch_In_the_Blink_of_an_Eye.md。
+
+- path: books/Mao_毛泽东选集.md
+  title: 毛泽东选集
+  author: 毛泽东
+  kind: 史料
+  provenance: 全文
+  tags: [政治文献]
+  note: 用户放入的选集文本，供检索。与短剧技法无关。

@@ -1,0 +1,124 @@
+{
+  "name": "demo",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "video_bitrate": "12M",
+  "shots": [
+    {
+      "path": "media/s01.mp4",
+      "src_in": 0.817,
+      "src_out": 3.383,
+      "speed": 1.167,
+      "anchor_x": 0.0,
+      "anchor_y": 0.35,
+      "zoom": 1.0,
+      "line": "你以为我还会求你？",
+      "_size": "1920x1080",
+      "_duration": 3.4,
+      "_fps": 30.0,
+      "_freeze": [
+        [
+          0.0,
+          0.8
+        ]
+      ],
+      "_black": [
+        [
+          0.0,
+          0.8
+        ]
+      ],
+      "eq": {
+        "brightness": 0.0,
+        "contrast": 1.06,
+        "saturation": 0.9
+      }
+    },
+    {
+      "path": "media/s02.mp4",
+      "src_in": 0.817,
+      "src_out": 3.383,
+      "speed": 1.167,
+      "anchor_x": 1.0,
+      "anchor_y": 0.35,
+      "zoom": 1.0,
+      "line": "离开我，你什么都不是。",
+      "_size": "1920x1080",
+      "_duration": 3.4,
+      "_fps": 30.0,
+      "_freeze": [
+        [
+          0.0,
+          0.8
+        ]
+      ],
+      "_black": [
+        [
+          0.0,
+          0.8
+        ]
+      ],
+      "transition": "fade",
+      "transition_duration": 0.12
+    },
+    {
+      "path": "media/s03.mp4",
+      "src_in": 0.817,
+      "src_out": 3.383,
+      "speed": 1.167,
+      "anchor_x": 0.5,
+      "anchor_y": 0.28,
+      "zoom": 1.12,
+      "line": "那你看着。",
+      "_size": "1920x1080",
+      "_duration": 3.4,
+      "_fps": 30.0,
+      "_freeze": [
+        [
+          0.0,
+          0.8
+        ]
+      ],
+      "_black": [
+        [
+          0.0,
+          0.8
+        ]
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "path": "media/vo1.wav",
+      "start": 0.08,
+      "volume": 1.0,
+      "role": "dialogue",
+      "duration": 1.999
+    },
+    {
+      "path": "media/vo2.wav",
+      "start": 2.245,
+      "volume": 1.0,
+      "role": "dialogue",
+      "duration": 1.999
+    },
+    {
+      "path": "media/vo3.wav",
+      "start": 4.324,
+      "volume": 1.0,
+      "role": "dialogue",
+      "duration": 1.999
+    }
+  ],
+  "_note": "src_in/src_out 已去掉片头片尾的黑场和静帧。speed 把镜头压到大约 2.2 秒。填 line，再按成片时间把配音写进 audio。",
+  "bgm": {
+    "path": "media/bgm.wav",
+    "volume": 0.2,
+    "duck": true,
+    "threshold": 0.02,
+    "ratio": 12,
+    "attack": 15,
+    "release": 280
+  }
+}

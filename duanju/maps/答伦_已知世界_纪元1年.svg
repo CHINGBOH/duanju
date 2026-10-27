@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120" role="img" aria-label="漏刻架空世界中答伦城周边的势力、水系和交通地图">
+  <title>《漏刻》答伦所知世界 · 纪元第1年</title>
+  <desc>架空创作地图，答伦绿洲夹在东部农耕王朝澜朝与北方游牧联盟厄兰诸帐之间。方位与路网为叙事示意，不是历史地图或测绘地图。</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f5e8ce"/><stop offset="1" stop-color="#e8d5ae"/></linearGradient>
+    <pattern id="sand" width="50" height="30" patternUnits="userSpaceOnUse"><path d="M7 20q10-9 23 0m3-10q6-4 12 0" fill="none" stroke="#caa96e" stroke-width="1.5" opacity=".55"/></pattern>
+    <pattern id="steppe" width="42" height="30" patternUnits="userSpaceOnUse"><path d="M7 22l3-7 3 7m13 2l4-10 4 10" fill="none" stroke="#98a572" stroke-width="1.4" opacity=".5"/></pattern>
+    <pattern id="mountains" width="65" height="46" patternUnits="userSpaceOnUse"><path d="M2 40L24 7l22 33m-31-9 9-13 10 13" fill="none" stroke="#927c79" stroke-width="2" opacity=".5"/></pattern>
+    <filter id="shadow"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#513f2b" flood-opacity=".22"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#8b4f36" stroke-width="1.6"/></marker>
+    <style>
+      text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#403527}
+      .title{font-size:45px;font-weight:800;letter-spacing:3px}.sub{font-size:18px;fill:#6c5b45}
+      .region{font-size:29px;font-weight:700;letter-spacing:3px}.minor{font-size:18px;fill:#655747}
+      .place{font-size:20px;font-weight:700}.small{font-size:15px;fill:#695d4c}
+      .road{fill:none;stroke:#a05537;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;opacity:.86}
+      .contact{fill:none;stroke:#7b4d4b;stroke-width:5;stroke-dasharray:12 11;stroke-linecap:round;opacity:.85}
+      .river{fill:none;stroke:#6d9dad;stroke-width:15;stroke-linecap:round;opacity:.85}
+      .dot{fill:#fff9ec;stroke:#704a30;stroke-width:4}.main-dot{fill:#a84632;stroke:#fff4d8;stroke-width:7}
+      .label-bg{fill:#f8edd7;stroke:#b59970;stroke-width:1.5;rx:10}
+    </style>
+  </defs>
+
+  <g id="base" data-era="E1">
+    <rect width="1800" height="1120" fill="url(#paper)"/>
+    <rect x="28" y="28" width="1744" height="1064" fill="none" stroke="#745f42" stroke-width="5"/>
+    <rect x="39" y="39" width="1722" height="1042" fill="none" stroke="#b59a72" stroke-width="1.5"/>
+    <path d="M55 1020Q320 970 530 1000T1100 1010T1760 990" fill="none" stroke="#c7b487" stroke-width="35" opacity=".4"/>
+  </g>
+
+  <g id="terrain" data-era="E1">
+    <path d="M430 370Q650 320 900 350T1290 390Q1420 545 1290 830L1040 935Q790 950 555 875Q370 740 430 370Z" fill="#dfc085" opacity=".56"/>
+    <path d="M430 370Q650 320 900 350T1290 390Q1420 545 1290 830L1040 935Q790 950 555 875Q370 740 430 370Z" fill="url(#sand)"/>
+    <path d="M360 145Q850 95 1330 130Q1500 190 1560 400L1270 450Q950 370 620 430L360 350Z" fill="#b1b88a" opacity=".5"/>
+    <path d="M360 145Q850 95 1330 130Q1500 190 1560 400L1270 450Q950 370 620 430L360 350Z" fill="url(#steppe)"/>
+    <path d="M85 340Q250 290 410 365L550 590Q480 800 310 945L85 885Z" fill="#beb0a5" opacity=".6"/>
+    <path d="M85 340Q250 290 410 365L550 590Q480 800 310 945L85 885Z" fill="url(#mountains)"/>
+    <path d="M430 890Q700 825 950 865T1390 880L1440 1060H430Z" fill="#c7bbb1" opacity=".75"/>
+    <path d="M430 890Q700 825 950 865T1390 880L1440 1060H430Z" fill="url(#mountains)"/>
+    <path d="M1320 400Q1520 315 1750 340V920Q1610 870 1435 780L1320 630Z" fill="#bbccaa" opacity=".73"/>
+    <path d="M1200 620q75-65 126-9t-5 114q-63 39-131-18t10-87Z" fill="#9bc1c0" stroke="#6d9dad" stroke-width="5"/>
+    <path class="river" d="M1255 625Q1380 610 1500 690T1760 650"/>
+    <path class="river" d="M1210 675Q1130 705 1070 750T960 815" stroke-width="9"/>
+    <path d="M1100 545q75-45 148 10q-12 70-100 68q-72-21-48-78Z" fill="#9fc0a5" opacity=".65"/>
+    <text class="region" x="655" y="637" fill="#927148">大 沙 海</text>
+    <text class="region" x="800" y="257" fill="#708052">北方草原</text>
+    <text class="region" x="1430" y="508" fill="#647e60">东部河谷</text>
+    <text class="region" x="565" y="954" fill="#796969">南山雪源</text>
+    <text class="region" x="126" y="656" fill="#796969">葱岭诸谷</text>
+    <text class="minor" x="1233" y="696">盐泽</text>
+  </g>
+
+  <g id="polities" data-era="E1">
+    <path d="M1305 432Q1450 368 1710 385V860Q1580 830 1440 753L1350 619Z" fill="#90ad87" opacity=".25" stroke="#53724e" stroke-width="3" stroke-dasharray="14 10"/>
+    <path d="M555 162Q950 100 1390 155L1445 350Q1300 395 1100 345Q820 325 600 402L380 332Z" fill="#a9ad7b" opacity=".22" stroke="#768058" stroke-width="3" stroke-dasharray="14 10"/>
+    <path d="M1050 490Q1190 445 1308 540L1340 750Q1208 855 1068 795L1012 643Z" fill="#d5ad76" opacity=".36" stroke="#af7a3e" stroke-width="4" stroke-dasharray="12 8"/>
+    <text class="region" x="1530" y="570">澜朝疆域</text>
+    <text class="region" x="850" y="335">厄兰诸帐</text>
+    <text class="minor" x="1090" y="772">答伦绿洲辖域 · 国号待定</text>
+    <text class="region" x="105" y="840">西方诸国</text>
+  </g>
+
+  <g id="routes" data-era="E1">
+    <path class="road" d="M1705 666Q1585 660 1470 675T1190 643Q1020 680 875 725T610 795Q420 800 280 767"/>
+    <path class="road" d="M1190 643Q1070 560 925 505T685 455Q500 480 300 555"/>
+    <path class="contact" d="M1150 238Q1095 325 1168 426T1190 643" marker-end="url(#arrow)"/>
+    <path class="contact" d="M1630 440Q1480 400 1340 495T1190 643" marker-end="url(#arrow)"/>
+    <text class="place" x="676" y="842" fill="#a05537">南道 · 沿山诸绿洲</text>
+    <text class="place" x="645" y="438" fill="#a05537">北道 · 诸城通路</text>
+    <text class="small" x="1080" y="368">北方使团与牧道</text>
+  </g>
+
+  <g id="places" data-era="E1" filter="url(#shadow)">
+    <circle class="dot" cx="1545" cy="673" r="11"/><text class="place" x="1563" y="636">东境关</text>
+    <circle class="dot" cx="1370" cy="670" r="10"/><text class="place" x="1360" y="632">驿路口</text>
+    <circle class="main-dot" cx="1190" cy="643" r="16"/><rect class="label-bg" x="1052" y="582" width="185" height="44"/><text class="place" x="1071" y="612" style="font-size:26px">答伦城</text>
+    <circle class="dot" cx="875" cy="725" r="10"/><text class="place" x="808" y="700">南道中站</text>
+    <circle class="dot" cx="925" cy="505" r="10"/><text class="place" x="884" y="480">北道中站</text>
+    <circle class="dot" cx="305" cy="555" r="10"/><text class="place" x="218" y="524">西北通口</text>
+    <circle class="dot" cx="280" cy="767" r="10"/><text class="place" x="178" y="746">西南通口</text>
+    <circle class="dot" cx="1150" cy="238" r="10"/><text class="place" x="1170" y="231">北方王帐方向</text>
+  </g>
+
+  <g id="frame">
+    <rect x="76" y="69" width="745" height="110" fill="#f8edd7" fill-opacity=".91" stroke="#9f825a" stroke-width="2" rx="13"/>
+    <text class="title" x="102" y="124">答伦所知世界</text>
+    <text class="sub" x="104" y="154">《漏刻》纪元第1年 · 架空交通与势力示意</text>
+    <g transform="translate(1648 112)" stroke="#6d593f" fill="none" stroke-width="3">
+      <circle r="52"/><path d="M0-72V72M-72 0H72M0-52l9 52-9 52-9-52Z" fill="#8b4f36"/>
+      <text x="-11" y="-61" style="font-size:23px;fill:#5d4933;stroke:none">北</text>
+    </g>
+    <rect x="86" y="948" width="520" height="117" fill="#f8edd7" fill-opacity=".94" stroke="#9f825a" stroke-width="2" rx="12"/>
+    <path class="road" d="M113 984h72"/><text class="small" x="207" y="991">商旅主道</text>
+    <path class="contact" d="M113 1024h72"/><text class="small" x="207" y="1031">使团／来往道</text>
+    <circle class="main-dot" cx="400" cy="984" r="9"/><text class="small" x="425" y="990">主城</text>
+    <text class="small" x="346" y="1031">不按比例，不作真实史地图</text>
+    <rect x="1230" y="955" width="475" height="104" fill="#f8edd7" fill-opacity=".95" stroke="#9f825a" stroke-width="2" rx="12"/>
+    <text class="place" x="1250" y="991">天庭层不占地理疆界</text>
+    <text class="small" x="1250" y="1020">其权力经约文、官时与人间岗位进入答伦</text>
+    <text class="small" x="1250" y="1044">城中权力关系见另一张城郭布局图</text>
+  </g>
+</svg>

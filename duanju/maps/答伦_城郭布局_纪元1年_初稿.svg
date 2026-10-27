@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-label="漏刻架空城市答伦城开篇时代的城门、水道、街市与权力机构布局">
+  <title>《漏刻》答伦城郭布局 · 纪元第1年</title>
+  <desc>架空城市功能布局图，标注东来使团、北方使团、水务、约籍、校时、报更与民间议席的空间关系。非楼兰考古复原图。</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f3e5ca"/><stop offset="1" stop-color="#e4cda4"/></linearGradient>
+    <pattern id="dunes" width="50" height="33" patternUnits="userSpaceOnUse"><path d="M4 21q11-9 24 0m7-12q7-5 13 0" fill="none" stroke="#c7a56d" stroke-width="1.4" opacity=".5"/></pattern>
+    <pattern id="reeds" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M8 29V8m0 4-5-5m5 11 7-8m10 19V5m0 8-5-6" fill="none" stroke="#6d946f" stroke-width="1.8" opacity=".7"/></pattern>
+    <filter id="soft"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#533d2b" flood-opacity=".23"/></filter>
+    <style>
+      text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#423426}
+      .title{font-size:44px;font-weight:800;letter-spacing:3px}.sub{font-size:18px;fill:#6f5940}
+      .place{font-size:21px;font-weight:700}.small{font-size:15px;fill:#6d5b45}.tiny{font-size:13px;fill:#6d5b45}
+      .wall{fill:none;stroke:#8b7358;stroke-width:13;stroke-linejoin:round}.inner-wall{fill:none;stroke:#c8a77a;stroke-width:5;stroke-linejoin:round}
+      .street{fill:none;stroke:#c39f6c;stroke-width:18;stroke-linecap:round;stroke-linejoin:round}
+      .lane{fill:none;stroke:#d6b584;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+      .water{fill:none;stroke:#6c9da7;stroke-width:18;stroke-linecap:round}.small-water{fill:none;stroke:#85afb2;stroke-width:10;stroke-linecap:round}
+      .gate{fill:#f7e5c4;stroke:#694d36;stroke-width:5}.block{stroke:#725840;stroke-width:3;rx:11}
+      .official{fill:#d2ae79}.public{fill:#a6bd9b}.transit{fill:#bdad8b}.time{fill:#d39877}
+      .callout{fill:#fbefda;stroke:#b99b73;stroke-width:2;rx:12}
+    </style>
+  </defs>
+
+  <g id="terrain" data-era="E1">
+    <rect width="1800" height="1200" fill="url(#paper)"/>
+    <rect x="30" y="30" width="1740" height="1140" fill="none" stroke="#806548" stroke-width="5"/>
+    <rect x="42" y="42" width="1716" height="1116" fill="none" stroke="#b99b73" stroke-width="1.5"/>
+    <path d="M70 310Q370 250 570 390T1000 400Q1420 280 1750 375V1080H70Z" fill="url(#dunes)"/>
+    <path d="M70 335Q250 310 410 460L590 540Q520 745 340 805L70 735Z" fill="#a5ba8e" opacity=".43"/>
+    <path d="M70 335Q250 310 410 460L590 540Q520 745 340 805L70 735Z" fill="url(#reeds)"/>
+    <path d="M80 390C230 400 330 520 445 545S620 615 740 625S950 690 1140 710S1410 715 1710 815" class="water"/>
+    <path d="M560 570Q600 660 580 760T640 930" class="small-water"/>
+    <path d="M735 630Q785 755 890 837T1050 950" class="small-water"/>
+    <path d="M1190 713Q1165 800 1260 900" class="small-water"/>
+    <ellipse cx="317" cy="512" rx="110" ry="64" fill="#9cbfb9" stroke="#6c9da7" stroke-width="5"/>
+    <text class="place" x="174" y="442">西侧湿地与旧河汊</text>
+    <text class="small" x="128" y="612">水路随年代可能改变</text>
+  </g>
+
+  <g id="external-roads" data-era="E1">
+    <path class="street" d="M918 45V240"/>
+    <path class="street" d="M1745 565Q1575 565 1408 596"/>
+    <path class="street" d="M145 970Q285 888 422 798"/>
+    <path class="street" d="M923 1150V995"/>
+    <text class="place" x="943" y="210">北方来路</text>
+    <text class="place" x="1512" y="609">东来驿路</text>
+    <text class="place" x="124" y="929">西行商道</text>
+    <text class="place" x="948" y="1137">南道</text>
+  </g>
+
+  <g id="city-wall" data-era="E1" filter="url(#soft)">
+    <path d="M511 307L887 230L1220 283L1435 463L1417 835L1177 1000L686 1000L420 813L414 517Z" fill="#ead1a1" fill-opacity=".65" stroke="#806a50" stroke-width="5"/>
+    <path class="wall" d="M511 307L887 230L1220 283L1435 463L1417 835L1177 1000L686 1000L420 813L414 517Z"/>
+    <path class="inner-wall" d="M511 307L887 230L1220 283L1435 463L1417 835L1177 1000L686 1000L420 813L414 517Z"/>
+    <rect class="gate" x="864" y="219" width="108" height="41" rx="7"/><text class="place" x="884" y="249">北门</text>
+    <rect class="gate" x="1392" y="562" width="63" height="82" rx="7"/><text class="place" x="1399" y="593">东</text><text class="place" x="1399" y="623">门</text>
+    <rect class="gate" x="864" y="976" width="119" height="42" rx="7"/><text class="place" x="886" y="1006">南门</text>
+    <rect class="gate" x="391" y="670" width="69" height="82" rx="7"/><text class="place" x="408" y="700">西</text><text class="place" x="408" y="730">门</text>
+  </g>
+
+  <g id="streets" data-era="E1">
+    <path class="street" d="M918 265Q910 410 922 585T923 975"/>
+    <path class="street" d="M455 706Q665 640 900 611T1385 604"/>
+    <path class="lane" d="M595 386Q785 450 918 585"/>
+    <path class="lane" d="M1215 350Q1120 480 930 600"/>
+    <path class="lane" d="M555 797Q700 740 907 770T1235 885"/>
+    <path class="lane" d="M1145 505Q1245 575 1280 703"/>
+    <path class="lane" d="M760 503Q685 580 600 650"/>
+    <path d="M720 609l32 19m-18-32 32 19M1165 682l32 34m-16-46 33 34" stroke="#876647" stroke-width="8" opacity=".7"/>
+    <text class="tiny" x="689" y="662">桥</text><text class="tiny" x="1181" y="741">桥</text>
+  </g>
+
+  <g id="civic-sites" data-era="E1" filter="url(#soft)">
+    <g id="northern-garrison"><rect class="block official" x="754" y="311" width="236" height="92"/><text class="place" x="775" y="348">边防营</text><text class="small" x="775" y="378">C05 · 戚野</text></g>
+    <g id="granary"><rect class="block public" x="559" y="381" width="164" height="89"/><text class="place" x="578" y="419">粮仓</text><text class="small" x="578" y="448">供给凭据</text></g>
+    <g id="court"><rect class="block official" x="1057" y="359" width="243" height="115"/><text class="place" x="1083" y="403">王廷院落</text><text class="small" x="1083" y="433">C01 阙临川 · C02 晏宁</text></g>
+    <g id="archives"><rect class="block official" x="1125" y="505" width="204" height="95"/><text class="place" x="1145" y="544">约籍库</text><text class="small" x="1145" y="574">C03 · 褚原</text></g>
+    <g id="market"><rect class="block transit" x="588" y="517" width="198" height="103"/><text class="place" x="610" y="556">互市街</text><text class="small" x="610" y="588">P05 · 纪连山</text></g>
+    <g id="water-office"><rect class="block public" x="475" y="641" width="222" height="108"/><text class="place" x="494" y="681">水闸与水务所</text><text class="small" x="494" y="714">C04 · 乔湛</text></g>
+    <g id="drum-tower"><circle cx="923" cy="600" r="48" fill="#be7b62" stroke="#81523e" stroke-width="5"/><text class="place" x="880" y="594" fill="#fff3d6">更鼓楼</text><text class="tiny" x="892" y="620">全城听见</text></g>
+    <g id="time-office"><rect class="block time" x="810" y="675" width="236" height="115"/><text class="place" x="831" y="717">校时署</text><text class="small" x="831" y="748">P01 陆鸣珂 · P02 岑照</text></g>
+    <g id="public-archive"><rect class="block time" x="1049" y="696" width="202" height="87"/><text class="place" x="1069" y="734">公档室</text><text class="small" x="1069" y="763">P03 · 程缄</text></g>
+    <g id="caravanserai"><rect class="block transit" x="1248" y="655" width="151" height="110"/><text class="place" x="1263" y="695">驿馆</text><text class="small" x="1263" y="724">两方使团</text></g>
+    <g id="western-homes"><rect class="block public" x="585" y="786" width="183" height="95"/><text class="place" x="604" y="824">西水户区</text><text class="small" x="604" y="852">按更取水</text></g>
+    <g id="eastern-homes"><rect class="block public" x="1196" y="808" width="185" height="96"/><text class="place" x="1213" y="847">东水户区</text><text class="small" x="1213" y="876">P04 · 陶苇</text></g>
+    <g id="assembly"><rect class="block public" x="997" y="858" width="204" height="89"/><text class="place" x="1014" y="895">城民议席</text><text class="small" x="1014" y="924">P06 · 乐蘅</text></g>
+    <g id="water-point"><circle cx="763" cy="884" r="28" fill="#a7c8c1" stroke="#648f93" stroke-width="5"/><text class="small" x="797" y="893">配水口与水牌</text></g>
+  </g>
+
+  <g id="legend-and-notes">
+    <rect class="callout" x="75" y="58" width="740" height="116"/>
+    <text class="title" x="101" y="112">答伦城郭布局</text>
+    <text class="sub" x="103" y="144">《漏刻》纪元第1年 · 城内约1500人 · 国人口约1.4万（创作估算）</text>
+    <rect class="callout" x="1475" y="174" width="256" height="360"/>
+    <text class="place" x="1496" y="212">读图顺序</text>
+    <text class="small" x="1496" y="250">东门进使团</text>
+    <text class="small" x="1496" y="285">驿馆交约文</text>
+    <text class="small" x="1496" y="320">约籍库入档</text>
+    <text class="small" x="1496" y="355">王廷发命令</text>
+    <text class="small" x="1496" y="390">校时署报更</text>
+    <text class="small" x="1496" y="425">水户按更生活</text>
+    <path d="M1493 455h212" stroke="#aa8b64" stroke-width="2"/>
+    <text class="tiny" x="1496" y="486">一声更鼓同时穿过</text>
+    <text class="tiny" x="1496" y="509">官令、水点和城门。</text>
+    <rect class="callout" x="76" y="1044" width="707" height="92"/>
+    <rect class="block official" x="100" y="1070" width="27" height="25"/><text class="small" x="140" y="1090">王廷 / 军政</text>
+    <rect class="block public" x="302" y="1070" width="27" height="25"/><text class="small" x="342" y="1090">水务 / 民间</text>
+    <rect class="block time" x="514" y="1070" width="27" height="25"/><text class="small" x="554" y="1090">校时 / 公档</text>
+    <rect class="callout" x="1190" y="1044" width="535" height="94"/>
+    <text class="small" x="1210" y="1078">四门与完整城垣为答伦设定，非楼兰遗址复原。</text>
+    <text class="small" x="1210" y="1108">非测绘图；岗位编号与权力关系图同源。</text>
+  </g>
+</svg>

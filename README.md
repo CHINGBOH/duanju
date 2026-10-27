@@ -1,0 +1,71 @@
+# duanju
+
+AI 短剧工程。仓库根目录就是入口：写戏的现行稿、查资料的知识库、把镜头表编成竖屏成片的命令，都从这里进。
+
+在仓库根目录执行命令。现在的本机副本在 `D:\Projects\duanju`，桌面快捷方式指向这里。
+
+## 先看哪里
+
+写戏和做工具是两条线。
+
+现行戏核是答伦，不是漏刻。2026-10-28 起，「全城偷时」降为历史方案。
+
+| 要做的事 | 从这里进 |
+| --- | --- |
+| 看现在往哪写 | `duanju/答伦_跨代故事总纲_新方向.md`（状态：当前开发方向） |
+| 看这座城的岗位 | `duanju/答伦_公共服务岗位与责任_纪元1年.md` |
+| 看哪些旧稿不能当新设定 | `duanju/答伦_城市系统缺口审计.md` |
+| 查理论、套路、节拍 | `kb/README.md`，命令是 `scripts/kb.py` |
+| 把镜头表渲染成片 | `python -m duanju` |
+
+漏刻还留着三层旧稿，文首已标明，不能直接当新设定：`duanju/漏刻_故事主线_暂定版.md`、`duanju/漏刻_权力框架_使用说明.md`、`duanju/漏刻_EP01_五分钟逐镜制作契约.md`。总纲留了一个口子：漏刻以后可以做成某一代、某一个人的故事，这件事还没定。
+
+`work/漏刻/项目.md` 是另一条竖屏卡（顾家丧礼上抢名分，漏箭只藏户籍），没有标成现行戏核。`work/白骨墩/项目.md` 已停用。
+
+## 命令
+
+```powershell
+.\.venv\Scripts\python.exe -m duanju --help
+.\.venv\Scripts\python.exe -m duanju check
+.\.venv\Scripts\python.exe -m duanju analyze 片段.mp4 -o episode.json
+.\.venv\Scripts\python.exe -m duanju render episode.json -o out.mp4
+.\.venv\Scripts\python.exe -m duanju inspect 片段.mp4
+.\.venv\Scripts\python.exe scripts\kb.py stats
+.\.venv\Scripts\python.exe scripts\kb.py find 蒙太奇
+```
+
+`check` 只核对时间轴公式。`analyze` 看黑场和静帧，写出镜头表。`render` 按镜头表调用 ffmpeg 出竖屏成片，`--dry-run` 只写滤镜图。`demo` 用假素材跑通整条管线，输出在 `demo/`。`inspect` 检测切点、景别、对白和节奏，会自己改用 `.venv` 里的 Python。
+
+ffmpeg 要在 `PATH` 里，或设置环境变量 `FFMPEG`、`FFPROBE`。本机若两者都没有，会再找 `D:\Tools\ffmpeg\bin`。
+
+知识库的常用查询写在 `kb/README.md`。改 `kb/` 里的 YAML、CSV，以及 `docs/`、`books/` 里的 Markdown。不要手改 `data/kb.duckdb`。源文件比库新时，查询会先重建。
+
+## 目录
+
+| 目录 | 作用 | 进 Git |
+| --- | --- | --- |
+| `duanju/` | 编译管线，以及答伦、漏刻设定稿和角色图 | 代码、设定、图进；电子书原件不进 |
+| `docs/` | 视听理论指南 | 进 |
+| `books/` | 原著 Markdown，供知识库切块 | Markdown 进；epub、pdf、azw3 不进 |
+| `kb/` | 标签、套路、节拍、提示词、表结构 | 进 |
+| `scripts/` | `kb.py` 建库查询，`books_to_md.py` 把书转成 Markdown | 进 |
+| `work/` | 项目卡和导出的资料包 | 进 |
+| `demo/` | 样例镜头表 | 镜头表进；成片和媒体不进 |
+| `clips/` | 参考片 | 不进视频和抽帧 |
+| `models/` | Whisper、YOLO 权重 | 不进 |
+| `fonts/` | 微软雅黑，渲染字幕用 | 不进 |
+| `data/` | 生成的 DuckDB | 不进 |
+| `.venv/` | 本机 Python 环境 | 不进 |
+
+## 环境
+
+这台机器已经有 `.venv`，里面装着知识库、检片和转书需要的包。换一台机器时，在仓库根目录：
+
+```powershell
+uv venv .venv
+uv pip install --python .venv\Scripts\python.exe -e ".[sense,books]"
+```
+
+装包装 uv，不用 pip。`sense` 是检片（Whisper、YOLO）。`books` 是电子书和扫描 PDF 转 Markdown。只查知识库、只渲染镜头表时，核心依赖 `duckdb` 和 `PyYAML` 就够，再加本机的 ffmpeg。
+
+检片用的权重放在 `models/`。YOLO 缺文件时会去下 `yolo11n.pt`。Whisper 使用 `models/whisper`。

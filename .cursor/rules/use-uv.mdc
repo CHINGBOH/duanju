@@ -1,0 +1,14 @@
+---
+description: Install Python packages for this project with uv, not pip
+alwaysApply: true
+---
+
+# Python packages use uv
+
+When installing Python packages for this project, use uv against the project venv. Do not use `python -m pip` or `pip install`.
+
+```powershell
+uv pip install --python .venv\Scripts\python.exe <package>
+```
+
+The venv is `D:\Projects\duanju\.venv`. Run the command from `D:\Projects\duanju`.

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120" role="img" aria-label="答伦绿洲人口、水系、城郭与聚落分布示意图">
+  <title>答伦绿洲聚落 · 纪元第1年</title>
+  <desc>架空设计：约一万四千人分居城郭、沿河村落与季节牧地；不是楼兰人口分布复原。</desc>
+  <defs>
+    <linearGradient id="sand" x2="0" y2="1"><stop stop-color="#f3e4c6"/><stop offset="1" stop-color="#ddc395"/></linearGradient>
+    <pattern id="salt" width="32" height="28" patternUnits="userSpaceOnUse"><path d="M3 13l7-4m8 10 8-4m-16 8 6-3" stroke="#b9a994" stroke-width="1.6" opacity=".65"/></pattern>
+    <pattern id="reeds" width="27" height="30" patternUnits="userSpaceOnUse"><path d="M7 28V8m0 5L2 8m5 12 6-8m8 16V5m0 9-5-7" stroke="#77906b" stroke-width="1.4" opacity=".7" fill="none"/></pattern>
+    <pattern id="fields" width="21" height="21" patternUnits="userSpaceOnUse"><path d="M0 20h21M0 10h21M10 0v21" stroke="#af9b62" stroke-width="1.2" opacity=".55"/></pattern>
+    <style>
+      text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#423526}
+      .title{font-size:43px;font-weight:800}.sub{font-size:19px;fill:#745c3f}.region{font-size:29px;font-weight:700}.place{font-size:21px;font-weight:700}.small{font-size:16px}.tiny{font-size:14px}
+      .river{fill:none;stroke:#75a8aa;stroke-width:29;stroke-linecap:round;stroke-linejoin:round}.branch{fill:none;stroke:#96bcb8;stroke-width:15;stroke-linecap:round}.road{fill:none;stroke:#ad7351;stroke-width:10;stroke-linecap:round;stroke-dasharray:1 0}.track{fill:none;stroke:#9a8063;stroke-width:5;stroke-dasharray:13 12}
+      .box{fill:#f9edd5;stroke:#a58862;stroke-width:2;rx:13}.hamlet{fill:#a5694a;stroke:#fff1d6;stroke-width:5}.camp{fill:#8d7760;stroke:#fff1d6;stroke-width:4}.town{fill:#dfc291;stroke:#715b42;stroke-width:10}.canal{fill:none;stroke:#709fa5;stroke-width:8;stroke-dasharray:18 7}
+    </style>
+  </defs>
+  <g id="land" data-era="E1">
+    <rect width="1800" height="1120" fill="url(#sand)"/>
+    <rect x="28" y="28" width="1744" height="1064" fill="none" stroke="#806447" stroke-width="5"/>
+    <rect x="40" y="40" width="1720" height="1040" fill="none" stroke="#c0a278" stroke-width="2"/>
+    <path d="M60 340Q365 260 578 365T951 310Q1160 250 1355 370Q1540 325 1740 440V866Q1438 790 1235 900T810 833Q492 970 60 782Z" fill="#c4c69b" opacity=".52"/>
+    <path d="M79 303Q310 276 500 405L365 732Q215 701 65 750Z" fill="url(#reeds)" opacity=".8"/>
+    <path d="M1310 310Q1540 285 1740 441V875Q1587 836 1370 872Z" fill="url(#salt)"/>
+    <path d="M425 606L675 620L720 786L481 815Z" fill="url(#fields)" opacity=".9"/>
+    <path d="M1040 385L1310 400L1330 595L1120 602Z" fill="url(#fields)" opacity=".8"/>
+    <path d="M965 718L1255 685L1295 848L1030 855Z" fill="url(#fields)" opacity=".8"/>
+    <text class="region" x="169" y="338">上游苇柳湿地</text>
+    <text class="region" x="1440" y="357">下游盐滩</text>
+    <text class="region" x="395" y="1001">季节草场</text>
+  </g>
+  <g id="water-system" data-era="E1">
+    <path class="river" d="M58 478Q230 510 374 468T665 470Q825 529 989 565T1313 628Q1510 651 1744 714"/>
+    <path class="branch" d="M650 470Q768 370 967 380T1270 492Q1455 538 1570 585"/>
+    <path class="branch" d="M703 487Q683 700 803 785T1140 852Q1370 889 1523 823"/>
+    <path class="canal" d="M385 465Q452 584 647 629T1010 666"/>
+    <path class="canal" d="M940 565Q980 495 1137 493"/>
+    <circle cx="391" cy="467" r="19" fill="#f7e5c3" stroke="#637f83" stroke-width="5"/>
+    <text class="place" x="278" y="427">上游分水口</text>
+    <text class="small" x="1400" y="735">末端水路会随年代迁移</text>
+  </g>
+  <g id="roads" data-era="E1">
+    <path class="road" d="M69 580Q360 560 675 570T1080 578Q1400 567 1740 609"/>
+    <path class="track" d="M846 241Q874 353 868 460T796 723Q716 828 643 948"/>
+    <text class="place" x="117" y="620">西行商道</text>
+    <text class="place" x="1460" y="576">东来驿道</text>
+    <text class="small" x="894" y="281">北方牧道</text>
+  </g>
+  <g id="settlements" data-era="E1">
+    <circle class="hamlet" cx="526" cy="650" r="18"/><text class="place" x="445" y="694">渠首村</text>
+    <circle class="hamlet" cx="689" cy="781" r="17"/><text class="place" x="598" y="822">南汊村</text>
+    <circle class="hamlet" cx="1118" cy="441" r="17"/><text class="place" x="1091" y="403">北渠村</text>
+    <circle class="hamlet" cx="1220" cy="770" r="17"/><text class="place" x="1184" y="808">下河村</text>
+    <circle class="hamlet" cx="1370" cy="623" r="16"/><text class="place" x="1350" y="662">渡口村</text>
+    <path class="town" d="M753 467L923 435L1021 493L1004 652L831 687L730 615Z"/>
+    <path d="M747 558Q862 551 1011 566" fill="none" stroke="#a87755" stroke-width="10"/>
+    <path d="M861 451Q862 561 850 677" fill="none" stroke="#a87755" stroke-width="8"/>
+    <path d="M756 540Q846 585 995 558" fill="none" stroke="#79a8a9" stroke-width="13"/>
+    <circle cx="873" cy="557" r="16" fill="#a44f38" stroke="#fff0d4" stroke-width="5"/>
+    <rect class="box" x="773" y="590" width="212" height="55"/><text class="region" x="798" y="627">答伦城</text>
+    <text class="small" x="763" y="709">城墙内约 1500 人</text>
+    <path d="M351 272l21-27 21 27Z" class="camp"/><text class="place" x="290" y="308">西苇牧点</text>
+    <path d="M1040 247l21-27 21 27Z" class="camp"/><text class="place" x="996" y="291">北草牧点</text>
+    <path d="M531 891l21-27 21 27Z" class="camp"/><text class="place" x="490" y="931">南缘牧点</text>
+  </g>
+  <g id="notes">
+    <rect class="box" x="77" y="68" width="1030" height="125"/>
+    <text class="title" x="103" y="119">答伦绿洲：一座小城与一片有人居住的水网</text>
+    <text class="sub" x="106" y="158">《漏刻》纪元第 1 年 · 以楼兰地区人口与环境为尺度的架空设计</text>
+    <rect class="box" x="1250" y="62" width="474" height="201"/>
+    <text class="place" x="1275" y="104">全国人口模型 · 约 1.4 万</text>
+    <text class="small" x="1276" y="143">城墙内常住：约 1500</text>
+    <text class="small" x="1276" y="178">沿河聚落：约 8500</text>
+    <text class="small" x="1276" y="213">季节牧地：约 4000</text>
+    <text class="tiny" x="1276" y="243">分配数字均为剧作估算，非考古统计</text>
+    <rect class="box" x="930" y="937" width="793" height="112"/>
+    <text class="small" x="953" y="976">水道与可耕地集中在狭窄河带；盐滩、沙地和牧地不计作城内街区。</text>
+    <text class="small" x="953" y="1011">△ 牧点位置会随季节变化；圆点只代表聚落群，不代表每一座村。</text>
+    <rect class="box" x="76" y="68" width="1" height="1" opacity="0"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+# 节拍模板：按时间切分的结构骨架。秒数是建议值，可按平台调整。
+# unit: 秒（单集）或 集（整季）
+
+- template: 单集90秒
+  unit: 秒
+  desc: 竖屏短剧单集的通用骨架
+  beats:
+    - {start: 0,  end: 5,  name: 开场钩子, goal: 直接切进危机或奇观，不交代背景, tags: [开场钩子]}
+    - {start: 5,  end: 20, name: 施压, goal: 反派占据权力或道德高地，压迫主角, tags: [冲突升级, 反派]}
+    - {start: 20, end: 35, name: 蓄力, goal: 主角隐忍，用微表情或一件小道具埋伏笔, tags: [伏笔道具, 潜台词]}
+    - {start: 35, end: 55, name: 突转, goal: 信物露出、关键人物进门、第一次反击, tags: [反转]}
+    - {start: 55, end: 75, name: 兑现, goal: 局势逆转，全场反应，释放情绪, tags: [发现相认]}
+    - {start: 75, end: 90, name: 卡点, goal: 抛出更大的危机或秘密，在最高点切黑, tags: [悬念卡点]}
+
+- template: 雷雨式60秒
+  unit: 秒
+  desc: 身世伦理类，靠信息差推进
+  beats:
+    - {start: 0,  end: 5,  name: 前史钩子, goal: 低位者进入豪门，看到一件跟自己过去有关的东西, tags: [豪门身世, 开场钩子]}
+    - {start: 5,  end: 20, name: 阶级打压, goal: 不知情的至亲羞辱她, tags: [家庭伦理, 冲突升级]}
+    - {start: 20, end: 35, name: 潜台词试探, goal: 她认出对方，对方没认出她, tags: [信息差, 潜台词]}
+    - {start: 35, end: 50, name: 第三者激化, goal: 反派入场，冲突加码, tags: [反派]}
+    - {start: 50, end: 60, name: 信物卡点, goal: 信物掉落，关键人物看见, tags: [伏笔道具, 悬念卡点]}
+
+- template: 茶馆式单场景120秒
+  unit: 秒
+  desc: 一个空间、四类人物
+  beats:
+    - {start: 0,   end: 30,  name: 入场施压, goal: 恶客砸场，掌柜赔笑, tags: [单场景, 冲突升级]}
+    - {start: 30,  end: 60,  name: 错位挑衅, goal: 恶客欺负一个看起来不起眼的客人, tags: [重复与错位]}
+    - {start: 60,  end: 90,  name: 金句冷对, goal: 不起眼的客人一句话戳破恶客底细, tags: [台词对白]}
+    - {start: 90,  end: 120, name: 反客为主, goal: 门外来人，局面翻转, tags: [反转, 群像]}
+
+- template: 整季80集
+  unit: 集
+  desc: 付费短剧整季的弧线
+  beats:
+    - {start: 1,  end: 3,  name: 入局, goal: 建立绝境、人设和核心秘密，第1集必须有大事件, tags: [开场钩子]}
+    - {start: 4,  end: 10, name: 第一轮打脸, goal: 先收拾小反派，让观众尝到甜头, tags: [反转]}
+    - {start: 11, end: 30, name: 升级, goal: 大反派下场，主角付出代价，开始揭开身世线, tags: [冲突升级, 豪门身世]}
+    - {start: 31, end: 50, name: 中点逆转, goal: 主角最大的依靠被夺走，或真相反转, tags: [反转, 发现相认]}
+    - {start: 51, end: 70, name: 绝境反攻, goal: 集齐证据和盟友，设局, tags: [戏中戏]}
+    - {start: 71, end: 80, name: 终局清算, goal: 揭出全部秘密，反派被自己的手段反噬, tags: [三幕结构, 复仇逆袭]}

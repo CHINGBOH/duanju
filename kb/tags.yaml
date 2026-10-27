@@ -1,0 +1,217 @@
+# 标签词表：所有标签都在这里定义，build 时按别名自动打到文本块上。
+#
+#   facet  分面：题材 / 结构 / 人物 / 视听 / 喜剧 / 生产
+#   zh     中文别名，子串匹配
+#   en     英文别名，整词匹配、不分大小写（只写够具体的词，免得误打）
+#
+# 打标规则：标题命中 1 次，或正文命中不少于 2 次，才打上标签。
+# 命中次数记为 weight，查询时按它排序。
+# 自动打不准的，到 manual_tags.csv 里手工加或删。
+
+题材:
+  豪门身世:
+    zh: [豪门, 霸总, 千金, 少爷, 继承, 身世, 嫡长, 财阀, 真假千金]
+    en: [aristocracy, inheritance, heir, heiress, bastard, patrimony, dynasty]
+    desc: 身份隐藏、血缘错位、家产争夺
+  复仇逆袭:
+    zh: [复仇, 逆袭, 报仇, 雪恨, 翻身, 黑化]
+    en: [revenge, vengeance, retribution, avenge]
+    desc: 受压—蓄力—反杀
+  虐恋情感:
+    zh: [虐恋, 三角恋, 修罗场, 畸恋, 白月光, 爱情, 情欲]
+    en: [jealousy, betrayal, infatuation, adultery, passion]
+    desc: 情感拉扯与误会
+  家庭伦理:
+    zh: [伦理, 母子, 父子, 骨肉, 血缘, 乱伦]
+    en: [incest, filial, parricide, fratricide, kinship]
+    desc: 亲情、伦理撕裂
+  悬疑惊悚:
+    zh: [悬疑, 惊悚, 凶手, 谋杀, 真相]
+    en: [suspense, murder, thriller, poisoning, assassin, treason]
+    desc: 谜面与揭底
+  悲剧宿命:
+    zh: [悲剧, 宿命, 毁灭, 命运]
+    en: [tragedy, tragic, fate, destiny, catastrophe, doom, nemesis]
+    desc: 必然性导致的毁灭
+  喜剧:
+    zh: [喜剧, 笑料, 滑稽, 幽默, 讽刺]
+    en: [comedy, comic, laughter, humour, humor, joke, jest, ludicrous, farce]
+    desc: 引人发笑
+
+结构:
+  开场钩子:
+    zh: [钩子, 前3秒, 3秒, 开场, 完播]
+    en: [hook, prologue, exposition, prelude]
+    desc: 前几秒抓住观众
+  悬念卡点:
+    zh: [卡点, 悬念, 断崖, 戛然而止]
+    en: [cliffhanger, suspense, curiosity, climax]
+    desc: 每集结尾留钩
+  反转:
+    zh: [反转, 突转, 打脸, 逆转]
+    en: [peripeteia, reversal, overturn]
+    desc: 局势急转到反面
+  发现相认:
+    zh: [相认, 认出, 揭穿, 真相大白, 马甲, 身份暴露]
+    en: [recognition, anagnorisis, unmask, revealed, disclosure]
+    desc: 由不知到知
+  信息差:
+    zh: [信息差, 戏剧反讽, 观众知道]
+    en: [dramatic irony, dissimulation, eavesdropping]
+    desc: 观众/角色知道的不一样多
+  戏中戏:
+    zh: [戏中戏, 捕鼠机, 设局, 请君入瓮]
+    en: [mousetrap, play within a play, dumb show]
+    desc: 设局逼对方露馅
+  冲突升级:
+    zh: [冲突, 升级, 施压, 打压, 对峙]
+    en: [conflict, collision, struggle, strife, duel, crisis]
+    desc: 意志对抗逐步加码
+  三幕结构:
+    zh: [三幕, 弗莱塔克, 金字塔, 情节点, 高潮]
+    en: [climax, three-act, denouement, plot, rising action]
+    desc: 整体结构骨架
+  节拍节奏:
+    zh: [节拍, 节奏, 时长, 秒]
+    en: [rhythm, tempo, pacing, cadence]
+    desc: 时间切分与节奏
+  单场景:
+    zh: [单场景, 密室, 三一律, 单一空间]
+    en: [unity of place, unity of time, single setting]
+    desc: 一个场景装下全部冲突
+  群像:
+    zh: [群像, 浮世绘, 图卷]
+    en: [ensemble, chorus, crowd, multitude]
+    desc: 多人物交替登场
+  伏笔道具:
+    zh: [伏笔, 信物, 道具, 玉佩, 手帕]
+    en: [prop, token, handkerchief, ring, dagger, talisman]
+    desc: 前面埋、后面爆
+
+人物:
+  人物塑造:
+    zh: [人设, 性格, 人物弧, 动机, 意志]
+    en: [characterization, characterisation, protagonist, hero, heroine, tragic flaw]
+    desc: 人物欲望与变化
+  反派:
+    zh: [反派, 恶毒, 绿茶, 小人]
+    en: [villain, antagonist, villainy, traitor, scoundrel]
+    desc: 对抗力量
+  台词对白:
+    zh: [台词, 对白, 独白]
+    en: [dialogue, soliloquy, monologue, aside, speech]
+    desc: 说什么、怎么说
+  潜台词:
+    zh: [潜台词, 言外之意]
+    en: [subtext, undertone, double entendre, hidden meaning]
+    desc: 没说出口的意思
+  表演:
+    zh: [表演, 演员, 微表情, 斯坦尼]
+    en: [actor, acting, gesture, facial, mime, pantomime, posture]
+    desc: 身体与表情
+
+视听:
+  分镜:
+    zh: [分镜, 镜号, 逐镜头]
+    en: [storyboard, shot list, scenario, continuity]
+    desc: 镜头拆分
+  景别:
+    zh: [景别, 特写, 近景, 中景, 全景, 远景]
+    en: [close-up, close up, long shot, medium shot, extreme close-up]
+    desc: 画面大小
+  运镜机位:
+    zh: [运镜, 推镜, 摇镜, 跟拍, 俯拍, 仰拍, 机位, 视点]
+    en: [camera angle, tracking shot, pan, tilt, camera movement]
+    desc: 摄影机怎么动、放在哪
+  构图:
+    zh: [构图, 画框, 三分法]
+    en: [composition, pictorial, framing, balance, symmetry]
+    desc: 画面内元素布局
+  光影色彩:
+    zh: [光影, 布光, 逆光, 色调, 色彩]
+    en: [lighting, chiaroscuro, shadow, tone, luminosity]
+    desc: 光线与色彩
+  剪辑蒙太奇:
+    zh: [剪辑, 蒙太奇, 剪接, 库里肖夫]
+    en: [montage, editing, cutting, splicing, juxtaposition]
+    desc: 镜头之间的连接
+  长镜头:
+    zh: [长镜头, 深焦]
+    en: [deep focus, long take, continuous shot]
+    desc: 镜头内部调度
+  声音音乐:
+    zh: [音效, 配乐, BGM, 声音, 音乐]
+    en: [sound, music, acoustic, auditory, orchestra]
+    desc: 听觉设计
+  竖屏:
+    zh: [竖屏, "9:16"]
+    en: [vertical video]
+    desc: 手机竖屏画幅
+
+喜剧:
+  视觉包袱:
+    zh: [包袱, 视觉笑料, 肢体]
+    en: [gag, slapstick, clown, buffoonery, tumble]
+    desc: 用动作和道具制造笑点
+  机械僵化:
+    zh: [机械, 僵化, 惯性]
+    en: [mechanical, automatism, rigidity, inelasticity, puppet, automaton]
+    desc: 柏格森：生命被机械化即可笑
+  重复与错位:
+    zh: [重复, 错位, 误会, 反差]
+    en: [repetition, inversion, incongruity, contradiction, disguise]
+    desc: 重复、颠倒、身份错位
+
+生产:
+  AI提示词:
+    zh: [提示词, 系统提示, Midjourney, Kling, Runway, Sora, Hailuo]
+    en: [prompt]
+    desc: 给大模型的指令模板
+  AI视频生成:
+    zh: [可灵, Kling, Sora, Runway, 海螺, Hailuo, 视频生成]
+    en: [text-to-video, ai video]
+    desc: 文生视频 / 图生视频
+  剧本格式:
+    zh: [剧本格式, 场景标题, 分场, 大纲, 分集]
+    en: [screenplay, scenario, dramatis personae, scene, act]
+    desc: 剧本与大纲的书写格式
+
+领域:
+  西域史:
+    zh: [楼兰, 鄯善, 罗布泊, 佉卢, 白龙堆, 伊循, 扜泥, 丝绸之路, 西域]
+    en: [Loulan, Kroraina]
+    desc: 楼兰、鄯善、罗布泊与丝路东端
+  编剧原理:
+    zh: [激励事件, 人物弧光, 故事脊椎, 对抗力量, 三幕剧]
+    en: [inciting incident]
+    desc: 故事原理：激励、对抗、人物弧
+  视听语法:
+    zh: [正反打, 主镜头, 轴线, 视线匹配, 三角形原理]
+    desc: 镜头组接与场面调度
+  剪辑原理:
+    zh: [剪辑点, 剪辑六原则]
+    desc: 剪辑取舍与节奏
+  分镜设计:
+    zh: [分镜头, 故事板, 镜号表]
+    en: [storyboard]
+    desc: 分镜绘制与镜号
+  动画原理:
+    zh: [原画, 中间画, 关键帧, 伸展与挤压]
+    en: [inbetween, keyframe]
+    desc: 原动画的时间与造型
+  人体形态:
+    zh: [人体比例, 人体结构, 动态素描]
+    desc: 人体骨骼、肌肉与动态
+  设计心理:
+    zh: [可供性, 示能, 易用性, 设计心理, 概念模型]
+    en: [affordance]
+    desc: 物品如何被人理解和使用
+  文学原著:
+    zh: [中篇小说, 短篇小说]
+    desc: 叙事文学作品全文
+  法国史:
+    zh: [法兰西, 德雷福斯, 七月王朝]
+    desc: 法国政治与思想史
+  政治文献:
+    zh: [矛盾论, 实践论, 毛泽东]
+    desc: 政治文献与论述

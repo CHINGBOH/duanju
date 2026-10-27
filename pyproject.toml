@@ -1,0 +1,37 @@
+[project]
+name = "duanju"
+version = "1.0.0"
+description = "AI 短剧工程：答伦设定、知识库、镜头表编译"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1",
+    "PyYAML>=6",
+]
+
+[project.optional-dependencies]
+sense = [
+    "faster-whisper>=1.1",
+    "ultralytics>=8.3",
+    "opencv-python>=4.10",
+    "librosa>=0.10",
+    "numpy>=2",
+]
+books = [
+    "pypdf>=5",
+    "rapidocr-onnxruntime>=1.4",
+    "mobi>=0.3",
+    "opencv-python>=4.10",
+    "Pillow>=10",
+    "numpy>=2",
+]
+
+[project.scripts]
+duanju = "duanju.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["duanju*"]
