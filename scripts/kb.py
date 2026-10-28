@@ -379,8 +379,8 @@ def cmd_doctor(_con, _a) -> None:
 
 
 def cmd_find(con, a) -> None:
-    if any(q in {"达伦", "答伦", "答伦城"} for q in a.query):
-        print("答伦城不在这个库里。查城用：python -m duanju city find " + " ".join(a.query))
+    if any(q in {"达伦", "答伦", "答伦城", "塔伦"} for q in a.query):
+        print("城叫楼兰，不在这个库里。答伦、达伦、塔伦是旧称或误写。查城用：python -m duanju city dict 楼兰")
     where, params, score = ["1=1"], [], ["0"]
     for q in a.query:
         where.append("(contains(heading, ?) OR contains(body, ?) OR body ILIKE ?)")

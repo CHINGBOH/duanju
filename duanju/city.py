@@ -239,7 +239,7 @@ def validate_lexicon(city: City) -> list[str]:
             errors.append(f"词典 {place_id} 写的是「{entry.get('name')}」，城内结构是「{place.name}」")
         if place_id.startswith("G") and entry.get("role") != city.offices[place_id].title:
             errors.append(f"词典 {place_id} 的岗位是「{entry.get('role')}」，责任图是「{city.offices[place_id].title}」")
-    for name in ("达伦", "苇泊", "偷时", "校时署"):
+    for name in ("答伦", "达伦", "塔伦", "苇泊", "偷时", "校时署"):
         hits = [entry for entry in data["entries"] if entry.get("name") == name]
         if not hits:
             errors.append(f"词典没收「{name}」")
